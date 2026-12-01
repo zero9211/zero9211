@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Raiders36K](https://twitter.com/search?q=Raiders) | `36K` |
-| 🥈 | [Browns34K](https://twitter.com/search?q=Browns) | `34K` |
-| 🥉 | [Watson31K](https://twitter.com/search?q=Watson) | `31K` |
-| 4️⃣ | [Mendoza42K](https://twitter.com/search?q=Mendoza) | `42K` |
-| 5️⃣ | [#RaiderNation](https://twitter.com/search?q=%23RaiderNation) | — |
-| 6️⃣ | [Padres52K](https://twitter.com/search?q=Padres) | `52K` |
-| 7️⃣ | [Spain274K](https://twitter.com/search?q=Spain) | `274K` |
-| 8️⃣ | [#DawgPound](https://twitter.com/search?q=%23DawgPound) | — |
-| 9️⃣ | [#TheGildedAge](https://twitter.com/search?q=%23TheGildedAge) | — |
-| 🔟 | [49ers66K](https://twitter.com/search?q=49ers) | `66K` |
+| 🥇 | [Good Tuesday19K](https://twitter.com/search?q=Good%20Tuesday) | `19K` |
+| 🥈 | [#Baelz1stConcert17K](https://twitter.com/search?q=%23Baelz1stConcert) | `17K` |
+| 🥉 | [Kyber Galaxy](https://twitter.com/search?q=Kyber%20Galaxy) | — |
+| 4️⃣ | [Happy New Month260K](https://twitter.com/search?q=Happy%20New%20Month) | `260K` |
+| 5️⃣ | [#à¸à¸¹à¸¡à¸±à¸à¸à¸´à¸à¸²à¸£à¸à¸¸à¸¨à¸¥2026771K](https://twitter.com/search?q=%23%E0%B8%94%E0%B8%B9%E0%B8%A1%E0%B8%B1%E0%B8%99%E0%B8%94%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%81%E0%B8%B8%E0%B8%A8%E0%B8%A52026) | `771K` |
+| 6️⃣ | [#socialplatforms_org](https://twitter.com/search?q=%23socialplatforms_org) | — |
+| 7️⃣ | [#TrAppLeStar](https://twitter.com/search?q=%23TrAppLeStar) | — |
+| 8️⃣ | [#GivingTuesday](https://twitter.com/search?q=%23GivingTuesday) | — |
+| 9️⃣ | [Happy 1st24K](https://twitter.com/search?q=Happy%201st) | `24K` |
+| 🔟 | [Baker42K](https://twitter.com/search?q=Baker) | `42K` |
 
 </details>
 
-<sub>🕐 更新于 2026-11-30 13:01 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-01 20:57 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-11-30 13:01 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-01 20:57 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 28879 | `Python` | A Claude Code skill bundle for bug hunting and external red-team work - … |
-| 🥈 | [obra/superpowers](https://github.com/obra/superpowers) | 330033 | `Shell` | An agentic skills framework & software development methodology that work… |
-| 🥉 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 68332 | `Python` | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://cli… |
-| 4️⃣ | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 73123 | `Python` | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
-| 5️⃣ | [cursor/plugins](https://github.com/cursor/plugins) | 20432 | `TypeScript` | Cursor plugin specification and official plugins |
-| 6️⃣ | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 213113 | `TypeScript` | Knowledge infrastructure to make your agents smarter. Search, scrape and… |
-| 7️⃣ | [nginx/nginx](https://github.com/nginx/nginx) | 33895 | `C` | The official NGINX Open Source repository. |
-| 8️⃣ | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 13190 | `C++` | OpenVINO™ is an open source toolkit for optimizing and deploying AI infe… |
-| 9️⃣ | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 75638 | `HTML` | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor,… |
-| 🔟 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 77636 | `Python` | AI agent skill that researches any topic across Reddit, X, YouTube, HN, … |
+| 🥇 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 30972 | `Python` | A Claude Code skill bundle for bug hunting and external red-team work - … |
+| 🥈 | [obra/superpowers](https://github.com/obra/superpowers) | 331314 | `Shell` | An agentic skills framework & software development methodology that work… |
+| 🥉 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 69169 | `Python` | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://cli… |
+| 4️⃣ | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 74096 | `Python` | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
+| 5️⃣ | [cursor/plugins](https://github.com/cursor/plugins) | 20745 | `TypeScript` | Cursor plugin specification and official plugins |
+| 6️⃣ | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 214141 | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. I… |
+| 7️⃣ | [nginx/nginx](https://github.com/nginx/nginx) | 34097 | `C` | The official NGINX Open Source repository. |
+| 8️⃣ | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 13403 | `C++` | OpenVINO™ is an open source toolkit for optimizing and deploying AI infe… |
+| 9️⃣ | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 76805 | `HTML` | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor,… |
+| 🔟 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 78626 | `Python` | AI agent skill that researches any topic across Reddit, X, YouTube, HN, … |
 
 </details>
 
-<sub>🕐 更新于 2026-11-30 13:01 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-01 20:57 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
