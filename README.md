@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Huang274K](https://twitter.com/search?q=Huang) | `274K` |
-| 🥈 | [Pepsi14K](https://twitter.com/search?q=Pepsi) | `14K` |
-| 🥉 | [Kennedy89K](https://twitter.com/search?q=Kennedy) | `89K` |
-| 4️⃣ | [Pocahontas](https://twitter.com/search?q=Pocahontas) | — |
-| 5️⃣ | [Elizabeth Warren41K](https://twitter.com/search?q=Elizabeth%20Warren) | `41K` |
-| 6️⃣ | [Swalwell](https://twitter.com/search?q=Swalwell) | — |
-| 7️⃣ | [YouTube TV](https://twitter.com/search?q=YouTube%20TV) | — |
-| 8️⃣ | [Iron Man100K](https://twitter.com/search?q=Iron%20Man) | `100K` |
-| 9️⃣ | [Bitcoin239K](https://twitter.com/search?q=Bitcoin) | `239K` |
-| 🔟 | [Halo57K](https://twitter.com/search?q=Halo) | `57K` |
+| 🥇 | [RED Friday](https://twitter.com/search?q=RED%20Friday) | — |
+| 🥈 | [thalia](https://twitter.com/search?q=thalia) | — |
+| 🥉 | [Remember Everyone Deployed](https://twitter.com/search?q=Remember%20Everyone%20Deployed) | — |
+| 4️⃣ | [#GenshinSpecialProgram](https://twitter.com/search?q=%23GenshinSpecialProgram) | — |
+| 5️⃣ | [Sarov](https://twitter.com/search?q=Sarov) | — |
+| 6️⃣ | [#PValleyStarz](https://twitter.com/search?q=%23PValleyStarz) | — |
+| 7️⃣ | [Rams48K](https://twitter.com/search?q=Rams) | `48K` |
+| 8️⃣ | [Don Toliver18K](https://twitter.com/search?q=Don%20Toliver) | `18K` |
+| 9️⃣ | [Mahomes31K](https://twitter.com/search?q=Mahomes) | `31K` |
+| 🔟 | [Hades18K](https://twitter.com/search?q=Hades) | `18K` |
 
 </details>
 
-<sub>🕐 更新于 2026-12-04 06:46 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-04 19:59 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-04 06:46 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-04 19:59 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 34380 | `Python` | A Claude Code skill bundle for bug hunting and external red-team work - … |
-| 🥈 | [obra/superpowers](https://github.com/obra/superpowers) | 332226 | `Shell` | An agentic skills framework & software development methodology that work… |
-| 🥉 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | 70498 | `Python` | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://cli… |
-| 4️⃣ | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 75268 | `Python` | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
-| 5️⃣ | [cursor/plugins](https://github.com/cursor/plugins) | 21356 | `TypeScript` | Cursor plugin specification and official plugins |
-| 6️⃣ | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 216207 | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. I… |
-| 7️⃣ | [nginx/nginx](https://github.com/nginx/nginx) | 34348 | `C` | The official NGINX Open Source repository. |
-| 8️⃣ | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 13736 | `C++` | OpenVINO™ is an open source toolkit for optimizing and deploying AI infe… |
-| 9️⃣ | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 78543 | `HTML` | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor,… |
-| 🔟 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 80193 | `Python` | The #1 agentic social search engine. AI agent skill that researches any … |
+| 🥇 | [mattpocock/skills](https://github.com/mattpocock/skills) | 338935 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 🥈 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 90866 | `C++` | Bitcoin Core integration/staging tree |
+| 🥉 | [thesysdev/openui](https://github.com/thesysdev/openui) | 16715 | `TypeScript` | The Open Standard for Generative UI |
+| 4️⃣ | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 20179 | `Python` | — |
+| 5️⃣ | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | 21196 | — | 🎓 Um caminho para a educação autodidata em Ciência da Computação! |
+| 6️⃣ | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | 2876 | `Kotlin` | A lightweight, LXC-like container runtime for Android and Linux. Run ful… |
+| 7️⃣ | [Infisical/infisical](https://github.com/Infisical/infisical) | 31088 | `TypeScript` | Infisical is the open-source platform for securing secrets, certificates… |
+| 8️⃣ | [cursor/plugins](https://github.com/cursor/plugins) | 21518 | `TypeScript` | Cursor plugin specification and official plugins |
+| 9️⃣ | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 60444 | `TypeScript` | Chrome DevTools for coding agents |
+| 🔟 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124729 | `TypeScript` | TradingAgents: Towards Agentic Finance Research |
 
 </details>
 
-<sub>🕐 更新于 2026-12-04 06:46 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-04 19:59 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
