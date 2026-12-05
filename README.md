@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [RED Friday](https://twitter.com/search?q=RED%20Friday) | — |
-| 🥈 | [thalia](https://twitter.com/search?q=thalia) | — |
-| 🥉 | [Remember Everyone Deployed](https://twitter.com/search?q=Remember%20Everyone%20Deployed) | — |
-| 4️⃣ | [#GenshinSpecialProgram](https://twitter.com/search?q=%23GenshinSpecialProgram) | — |
-| 5️⃣ | [Sarov](https://twitter.com/search?q=Sarov) | — |
-| 6️⃣ | [#PValleyStarz](https://twitter.com/search?q=%23PValleyStarz) | — |
-| 7️⃣ | [Rams48K](https://twitter.com/search?q=Rams) | `48K` |
-| 8️⃣ | [Don Toliver18K](https://twitter.com/search?q=Don%20Toliver) | `18K` |
-| 9️⃣ | [Mahomes31K](https://twitter.com/search?q=Mahomes) | `31K` |
-| 🔟 | [Hades18K](https://twitter.com/search?q=Hades) | `18K` |
+| 🥇 | [Utah31K](https://twitter.com/search?q=Utah) | `31K` |
+| 🥈 | [Maxey11K](https://twitter.com/search?q=Maxey) | `11K` |
+| 🥉 | [Kenny Johnson](https://twitter.com/search?q=Kenny%20Johnson) | — |
+| 4️⃣ | [Hawks23K](https://twitter.com/search?q=Hawks) | `23K` |
+| 5️⃣ | [LeBron43K](https://twitter.com/search?q=LeBron) | `43K` |
+| 6️⃣ | [#SmackDown15K](https://twitter.com/search?q=%23SmackDown) | `15K` |
+| 7️⃣ | [#TheLastDriveIn](https://twitter.com/search?q=%23TheLastDriveIn) | — |
+| 8️⃣ | [#ROHFinalBattle](https://twitter.com/search?q=%23ROHFinalBattle) | — |
+| 9️⃣ | [Sixers16K](https://twitter.com/search?q=Sixers) | `16K` |
+| 🔟 | [Aaron Wiggins](https://twitter.com/search?q=Aaron%20Wiggins) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-04 19:59 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-05 13:08 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-04 19:59 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-05 13:08 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [mattpocock/skills](https://github.com/mattpocock/skills) | 338935 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
-| 🥈 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 90866 | `C++` | Bitcoin Core integration/staging tree |
-| 🥉 | [thesysdev/openui](https://github.com/thesysdev/openui) | 16715 | `TypeScript` | The Open Standard for Generative UI |
-| 4️⃣ | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 20179 | `Python` | — |
-| 5️⃣ | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | 21196 | — | 🎓 Um caminho para a educação autodidata em Ciência da Computação! |
-| 6️⃣ | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | 2876 | `Kotlin` | A lightweight, LXC-like container runtime for Android and Linux. Run ful… |
-| 7️⃣ | [Infisical/infisical](https://github.com/Infisical/infisical) | 31088 | `TypeScript` | Infisical is the open-source platform for securing secrets, certificates… |
-| 8️⃣ | [cursor/plugins](https://github.com/cursor/plugins) | 21518 | `TypeScript` | Cursor plugin specification and official plugins |
-| 9️⃣ | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 60444 | `TypeScript` | Chrome DevTools for coding agents |
-| 🔟 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | 124729 | `TypeScript` | TradingAgents: Towards Agentic Finance Research |
+| 🥇 | [mattpocock/skills](https://github.com/mattpocock/skills) | 339705 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 🥈 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 91086 | `C++` | Bitcoin Core integration/staging tree |
+| 🥉 | [thesysdev/openui](https://github.com/thesysdev/openui) | 17367 | `TypeScript` | The Open Standard for Generative UI |
+| 4️⃣ | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 20492 | `Python` | — |
+| 5️⃣ | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | 21343 | — | 🎓 Um caminho para a educação autodidata em Ciência da Computação! |
+| 6️⃣ | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | 3156 | `Kotlin` | A lightweight, LXC-like container runtime for Android and Linux. Run ful… |
+| 7️⃣ | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 7274 | `Python` | Autonomous Hacking Agent for Red Team |
+| 8️⃣ | [Infisical/infisical](https://github.com/Infisical/infisical) | 31455 | `TypeScript` | Infisical is the open-source platform for securing secrets, certificates… |
+| 9️⃣ | [cursor/plugins](https://github.com/cursor/plugins) | 21705 | `TypeScript` | Cursor plugin specification and official plugins |
+| 🔟 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 60675 | `TypeScript` | Chrome DevTools for coding agents |
 
 </details>
 
-<sub>🕐 更新于 2026-12-04 19:59 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-05 13:08 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
