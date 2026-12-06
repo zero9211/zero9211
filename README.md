@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Utah31K](https://twitter.com/search?q=Utah) | `31K` |
-| 🥈 | [Maxey11K](https://twitter.com/search?q=Maxey) | `11K` |
-| 🥉 | [Kenny Johnson](https://twitter.com/search?q=Kenny%20Johnson) | — |
-| 4️⃣ | [Hawks23K](https://twitter.com/search?q=Hawks) | `23K` |
-| 5️⃣ | [LeBron43K](https://twitter.com/search?q=LeBron) | `43K` |
-| 6️⃣ | [#SmackDown15K](https://twitter.com/search?q=%23SmackDown) | `15K` |
-| 7️⃣ | [#TheLastDriveIn](https://twitter.com/search?q=%23TheLastDriveIn) | — |
-| 8️⃣ | [#ROHFinalBattle](https://twitter.com/search?q=%23ROHFinalBattle) | — |
-| 9️⃣ | [Sixers16K](https://twitter.com/search?q=Sixers) | `16K` |
-| 🔟 | [Aaron Wiggins](https://twitter.com/search?q=Aaron%20Wiggins) | — |
+| 🥇 | [UCLA18K](https://twitter.com/search?q=UCLA) | `18K` |
+| 🥈 | [Hoover](https://twitter.com/search?q=Hoover) | — |
+| 🥉 | [Indiana27K](https://twitter.com/search?q=Indiana) | `27K` |
+| 4️⃣ | [Texas240K](https://twitter.com/search?q=Texas) | `240K` |
+| 5️⃣ | [#iufb](https://twitter.com/search?q=%23iufb) | — |
+| 6️⃣ | [Asians55K](https://twitter.com/search?q=Asians) | `55K` |
+| 7️⃣ | [Georgia87K](https://twitter.com/search?q=Georgia) | `87K` |
+| 8️⃣ | [Charlie Becker](https://twitter.com/search?q=Charlie%20Becker) | — |
+| 9️⃣ | [Tyler Morris](https://twitter.com/search?q=Tyler%20Morris) | — |
+| 🔟 | [Arch50K](https://twitter.com/search?q=Arch) | `50K` |
 
 </details>
 
-<sub>🕐 更新于 2026-12-05 13:08 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-06 12:48 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-05 13:08 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-06 12:48 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [mattpocock/skills](https://github.com/mattpocock/skills) | 339705 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
-| 🥈 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 91086 | `C++` | Bitcoin Core integration/staging tree |
-| 🥉 | [thesysdev/openui](https://github.com/thesysdev/openui) | 17367 | `TypeScript` | The Open Standard for Generative UI |
-| 4️⃣ | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 20492 | `Python` | — |
-| 5️⃣ | [Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao) | 21343 | — | 🎓 Um caminho para a educação autodidata em Ciência da Computação! |
-| 6️⃣ | [ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS) | 3156 | `Kotlin` | A lightweight, LXC-like container runtime for Android and Linux. Run ful… |
-| 7️⃣ | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 7274 | `Python` | Autonomous Hacking Agent for Red Team |
-| 8️⃣ | [Infisical/infisical](https://github.com/Infisical/infisical) | 31455 | `TypeScript` | Infisical is the open-source platform for securing secrets, certificates… |
-| 9️⃣ | [cursor/plugins](https://github.com/cursor/plugins) | 21705 | `TypeScript` | Cursor plugin specification and official plugins |
-| 🔟 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 60675 | `TypeScript` | Chrome DevTools for coding agents |
+| 🥇 | [Infisical/infisical](https://github.com/Infisical/infisical) | 32071 | `TypeScript` | Infisical is the open-source platform for securing secrets, certificates… |
+| 🥈 | [jundot/omlx](https://github.com/jundot/omlx) | 24528 | `Python` | LLM inference server with continuous batching & SSD caching for Apple Si… |
+| 🥉 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 81292 | `Python` | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX,… |
+| 4️⃣ | [mattpocock/skills](https://github.com/mattpocock/skills) | 340618 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 5️⃣ | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 91341 | `C++` | Bitcoin Core integration/staging tree |
+| 6️⃣ | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 52174 | `C++` | Big AI models on any consumer hardware: one-click install for Windows / … |
+| 7️⃣ | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 137697 | `C++` | LLM inference in C/C++ |
+| 8️⃣ | [cursor/plugins](https://github.com/cursor/plugins) | 21947 | `TypeScript` | Cursor plugin specification and official plugins |
+| 9️⃣ | [thesysdev/openui](https://github.com/thesysdev/openui) | 18390 | `TypeScript` | The Open Standard for Generative UI |
+| 🔟 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 77419 | `Python` | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 oth… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-05 13:08 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-06 12:48 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
