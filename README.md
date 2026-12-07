@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [UCLA18K](https://twitter.com/search?q=UCLA) | `18K` |
-| 🥈 | [Hoover](https://twitter.com/search?q=Hoover) | — |
-| 🥉 | [Indiana27K](https://twitter.com/search?q=Indiana) | `27K` |
-| 4️⃣ | [Texas240K](https://twitter.com/search?q=Texas) | `240K` |
-| 5️⃣ | [#iufb](https://twitter.com/search?q=%23iufb) | — |
-| 6️⃣ | [Asians55K](https://twitter.com/search?q=Asians) | `55K` |
-| 7️⃣ | [Georgia87K](https://twitter.com/search?q=Georgia) | `87K` |
-| 8️⃣ | [Charlie Becker](https://twitter.com/search?q=Charlie%20Becker) | — |
-| 9️⃣ | [Tyler Morris](https://twitter.com/search?q=Tyler%20Morris) | — |
-| 🔟 | [Arch50K](https://twitter.com/search?q=Arch) | `50K` |
+| 🥇 | [Steelers52K](https://twitter.com/search?q=Steelers) | `52K` |
+| 🥈 | [Mason Rudolph](https://twitter.com/search?q=Mason%20Rudolph) | — |
+| 🥉 | [Texans25K](https://twitter.com/search?q=Texans) | `25K` |
+| 4️⃣ | [#HereWeGo](https://twitter.com/search?q=%23HereWeGo) | — |
+| 5️⃣ | [Bills116K](https://twitter.com/search?q=Bills) | `116K` |
+| 6️⃣ | [Chivas101K](https://twitter.com/search?q=Chivas) | `101K` |
+| 7️⃣ | [Will Anderson](https://twitter.com/search?q=Will%20Anderson) | — |
+| 8️⃣ | [Stroud](https://twitter.com/search?q=Stroud) | — |
+| 9️⃣ | [Demeco](https://twitter.com/search?q=Demeco) | — |
+| 🔟 | [Josh Allen34K](https://twitter.com/search?q=Josh%20Allen) | `34K` |
 
 </details>
 
-<sub>🕐 更新于 2026-12-06 12:48 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-07 13:07 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-06 12:48 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-07 13:07 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [Infisical/infisical](https://github.com/Infisical/infisical) | 32071 | `TypeScript` | Infisical is the open-source platform for securing secrets, certificates… |
-| 🥈 | [jundot/omlx](https://github.com/jundot/omlx) | 24528 | `Python` | LLM inference server with continuous batching & SSD caching for Apple Si… |
-| 🥉 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 81292 | `Python` | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX,… |
-| 4️⃣ | [mattpocock/skills](https://github.com/mattpocock/skills) | 340618 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
-| 5️⃣ | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 91341 | `C++` | Bitcoin Core integration/staging tree |
-| 6️⃣ | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 52174 | `C++` | Big AI models on any consumer hardware: one-click install for Windows / … |
-| 7️⃣ | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 137697 | `C++` | LLM inference in C/C++ |
-| 8️⃣ | [cursor/plugins](https://github.com/cursor/plugins) | 21947 | `TypeScript` | Cursor plugin specification and official plugins |
-| 9️⃣ | [thesysdev/openui](https://github.com/thesysdev/openui) | 18390 | `TypeScript` | The Open Standard for Generative UI |
-| 🔟 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 77419 | `Python` | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 oth… |
+| 🥇 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 54507 | `C++` | Big AI models on any consumer hardware: one-click install for Windows / … |
+| 🥈 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 91803 | `C++` | Bitcoin Core integration/staging tree |
+| 🥉 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 21540 | `Python` | — |
+| 4️⃣ | [jundot/omlx](https://github.com/jundot/omlx) | 24816 | `Python` | LLM inference server with continuous batching & SSD caching for Apple Si… |
+| 5️⃣ | [jesdga95/basalt](https://github.com/jesdga95/basalt) | 3546 | `C++` | Local inference engine optimized for NVIDIA Blackwell |
+| 6️⃣ | [Infisical/infisical](https://github.com/Infisical/infisical) | 32688 | `TypeScript` | Infisical is the open-source platform for securing secrets, certificates… |
+| 7️⃣ | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 61437 | `TypeScript` | Chrome DevTools for coding agents |
+| 8️⃣ | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 7544 | `Python` | Agent skill: design any process, idea, or problem into an ICM workspace … |
+| 9️⃣ | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 81762 | `Python` | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX,… |
+| 🔟 | [thesysdev/openui](https://github.com/thesysdev/openui) | 19562 | `TypeScript` | The Open Standard for Generative UI |
 
 </details>
 
-<sub>🕐 更新于 2026-12-06 12:48 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-07 13:07 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
