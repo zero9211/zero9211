@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Steelers52K](https://twitter.com/search?q=Steelers) | `52K` |
-| 🥈 | [Mason Rudolph](https://twitter.com/search?q=Mason%20Rudolph) | — |
-| 🥉 | [Texans25K](https://twitter.com/search?q=Texans) | `25K` |
-| 4️⃣ | [#HereWeGo](https://twitter.com/search?q=%23HereWeGo) | — |
-| 5️⃣ | [Bills116K](https://twitter.com/search?q=Bills) | `116K` |
-| 6️⃣ | [Chivas101K](https://twitter.com/search?q=Chivas) | `101K` |
-| 7️⃣ | [Will Anderson](https://twitter.com/search?q=Will%20Anderson) | — |
-| 8️⃣ | [Stroud](https://twitter.com/search?q=Stroud) | — |
-| 9️⃣ | [Demeco](https://twitter.com/search?q=Demeco) | — |
-| 🔟 | [Josh Allen34K](https://twitter.com/search?q=Josh%20Allen) | `34K` |
+| 🥇 | [Cowboys88K](https://twitter.com/search?q=Cowboys) | `88K` |
+| 🥈 | [Jerry80K](https://twitter.com/search?q=Jerry) | `80K` |
+| 🥉 | [#HappyBirthdayNicki](https://twitter.com/search?q=%23HappyBirthdayNicki) | — |
+| 4️⃣ | [Seahawks42K](https://twitter.com/search?q=Seahawks) | `42K` |
+| 5️⃣ | [Minji12K](https://twitter.com/search?q=Minji) | `12K` |
+| 6️⃣ | [#FATAND44](https://twitter.com/search?q=%23FATAND44) | — |
+| 7️⃣ | [Hanni17K](https://twitter.com/search?q=Hanni) | `17K` |
+| 8️⃣ | [Dak Prescott](https://twitter.com/search?q=Dak%20Prescott) | — |
+| 9️⃣ | [NewJeans70K](https://twitter.com/search?q=NewJeans) | `70K` |
+| 🔟 | [At World's End](https://twitter.com/search?q=At%20World's%20End) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-07 13:07 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-08 16:58 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-07 13:07 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-08 16:58 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 54507 | `C++` | Big AI models on any consumer hardware: one-click install for Windows / … |
-| 🥈 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 91803 | `C++` | Bitcoin Core integration/staging tree |
-| 🥉 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 21540 | `Python` | — |
-| 4️⃣ | [jundot/omlx](https://github.com/jundot/omlx) | 24816 | `Python` | LLM inference server with continuous batching & SSD caching for Apple Si… |
-| 5️⃣ | [jesdga95/basalt](https://github.com/jesdga95/basalt) | 3546 | `C++` | Local inference engine optimized for NVIDIA Blackwell |
-| 6️⃣ | [Infisical/infisical](https://github.com/Infisical/infisical) | 32688 | `TypeScript` | Infisical is the open-source platform for securing secrets, certificates… |
-| 7️⃣ | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 61437 | `TypeScript` | Chrome DevTools for coding agents |
-| 8️⃣ | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 7544 | `Python` | Agent skill: design any process, idea, or problem into an ICM workspace … |
-| 9️⃣ | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 81762 | `Python` | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX,… |
-| 🔟 | [thesysdev/openui](https://github.com/thesysdev/openui) | 19562 | `TypeScript` | The Open Standard for Generative UI |
+| 🥇 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 9402 | `Python` | Agent skill: design any process, idea, or problem into an ICM workspace … |
+| 🥈 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 56979 | `C++` | Big AI models on any consumer hardware: one-click install for Windows / … |
+| 🥉 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 92159 | `C++` | Bitcoin Core integration/staging tree |
+| 4️⃣ | [thesysdev/openui](https://github.com/thesysdev/openui) | 21038 | `TypeScript` | The Open Standard for Generative UI |
+| 5️⃣ | [Infisical/infisical](https://github.com/Infisical/infisical) | 33236 | `TypeScript` | Infisical is the open-source platform for securing secrets, certificates… |
+| 6️⃣ | [jesdga95/basalt](https://github.com/jesdga95/basalt) | 4282 | `C++` | Local inference engine optimized for NVIDIA Blackwell |
+| 7️⃣ | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 12242 | `Rust` | Open source inference engine that spreads models across your GPU, RAM, a… |
+| 8️⃣ | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 82297 | `Python` | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX,… |
+| 9️⃣ | [jundot/omlx](https://github.com/jundot/omlx) | 25081 | `Python` | LLM inference server with continuous batching & SSD caching for Apple Si… |
+| 🔟 | [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | 54822 | — | A curated list of awesome remote jobs and resources. Inspired by https:/… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-07 13:07 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-08 16:58 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
