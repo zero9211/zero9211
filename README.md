@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Cowboys88K](https://twitter.com/search?q=Cowboys) | `88K` |
-| 🥈 | [Jerry80K](https://twitter.com/search?q=Jerry) | `80K` |
-| 🥉 | [#HappyBirthdayNicki](https://twitter.com/search?q=%23HappyBirthdayNicki) | — |
-| 4️⃣ | [Seahawks42K](https://twitter.com/search?q=Seahawks) | `42K` |
-| 5️⃣ | [Minji12K](https://twitter.com/search?q=Minji) | `12K` |
-| 6️⃣ | [#FATAND44](https://twitter.com/search?q=%23FATAND44) | — |
-| 7️⃣ | [Hanni17K](https://twitter.com/search?q=Hanni) | `17K` |
-| 8️⃣ | [Dak Prescott](https://twitter.com/search?q=Dak%20Prescott) | — |
-| 9️⃣ | [NewJeans70K](https://twitter.com/search?q=NewJeans) | `70K` |
-| 🔟 | [At World's End](https://twitter.com/search?q=At%20World's%20End) | — |
+| 🥇 | [Tony Brothers](https://twitter.com/search?q=Tony%20Brothers) | — |
+| 🥈 | [Isaiah Stewart](https://twitter.com/search?q=Isaiah%20Stewart) | — |
+| 🥉 | [Grizzlies](https://twitter.com/search?q=Grizzlies) | — |
+| 4️⃣ | [Cloudflare53K](https://twitter.com/search?q=Cloudflare) | `53K` |
+| 5️⃣ | [Injustice 3](https://twitter.com/search?q=Injustice%203) | — |
+| 6️⃣ | [Edey](https://twitter.com/search?q=Edey) | — |
+| 7️⃣ | [Beef Stew](https://twitter.com/search?q=Beef%20Stew) | — |
+| 8️⃣ | [#RHONY](https://twitter.com/search?q=%23RHONY) | — |
+| 9️⃣ | [Celtics25K](https://twitter.com/search?q=Celtics) | `25K` |
+| 🔟 | [#TurnItAllTeal](https://twitter.com/search?q=%23TurnItAllTeal) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-08 16:58 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-09 16:29 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-08 16:58 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-09 16:29 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 9402 | `Python` | Agent skill: design any process, idea, or problem into an ICM workspace … |
-| 🥈 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 56979 | `C++` | Big AI models on any consumer hardware: one-click install for Windows / … |
-| 🥉 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 92159 | `C++` | Bitcoin Core integration/staging tree |
-| 4️⃣ | [thesysdev/openui](https://github.com/thesysdev/openui) | 21038 | `TypeScript` | The Open Standard for Generative UI |
-| 5️⃣ | [Infisical/infisical](https://github.com/Infisical/infisical) | 33236 | `TypeScript` | Infisical is the open-source platform for securing secrets, certificates… |
-| 6️⃣ | [jesdga95/basalt](https://github.com/jesdga95/basalt) | 4282 | `C++` | Local inference engine optimized for NVIDIA Blackwell |
-| 7️⃣ | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 12242 | `Rust` | Open source inference engine that spreads models across your GPU, RAM, a… |
-| 8️⃣ | [unslothai/unsloth](https://github.com/unslothai/unsloth) | 82297 | `Python` | Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX,… |
-| 9️⃣ | [jundot/omlx](https://github.com/jundot/omlx) | 25081 | `Python` | LLM inference server with continuous batching & SSD caching for Apple Si… |
-| 🔟 | [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | 54822 | — | A curated list of awesome remote jobs and resources. Inspired by https:/… |
+| 🥇 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 62462 | `TypeScript` | Chrome DevTools for coding agents |
+| 🥈 | [helm/helm](https://github.com/helm/helm) | 30800 | `Go` | The Kubernetes Package Manager |
+| 🥉 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 10281 | `Python` | Agent skill: design any process, idea, or problem into an ICM workspace … |
+| 4️⃣ | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 83565 | `TypeScript` | 🌊 The original agent harness. Deploy intelligent multi-player swarms, co… |
+| 5️⃣ | [prettier/prettier](https://github.com/prettier/prettier) | 52783 | `JavaScript` | Prettier is an opinionated code formatter. |
+| 6️⃣ | [fluxcd/flux2](https://github.com/fluxcd/flux2) | 8772 | `Go` | Open and extensible continuous delivery solution for Kubernetes. Powered… |
+| 7️⃣ | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 82642 | `Python` | Learn AI Engineering! Learn it. Build it. Ship it for others. |
+| 8️⃣ | [thesysdev/openui](https://github.com/thesysdev/openui) | 21814 | `TypeScript` | The Open Standard for Generative UI |
+| 9️⃣ | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 79174 | `Java` | Free and Open Source, Distributed, RESTful Search Engine |
+| 🔟 | [nodejs/node](https://github.com/nodejs/node) | 123790 | `JavaScript` | Node.js JavaScript runtime ✨🐢🚀✨ |
 
 </details>
 
-<sub>🕐 更新于 2026-12-08 16:58 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-09 16:29 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
