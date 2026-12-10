@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Tony Brothers](https://twitter.com/search?q=Tony%20Brothers) | — |
-| 🥈 | [Isaiah Stewart](https://twitter.com/search?q=Isaiah%20Stewart) | — |
-| 🥉 | [Grizzlies](https://twitter.com/search?q=Grizzlies) | — |
-| 4️⃣ | [Cloudflare53K](https://twitter.com/search?q=Cloudflare) | `53K` |
-| 5️⃣ | [Injustice 3](https://twitter.com/search?q=Injustice%203) | — |
-| 6️⃣ | [Edey](https://twitter.com/search?q=Edey) | — |
-| 7️⃣ | [Beef Stew](https://twitter.com/search?q=Beef%20Stew) | — |
-| 8️⃣ | [#RHONY](https://twitter.com/search?q=%23RHONY) | — |
-| 9️⃣ | [Celtics25K](https://twitter.com/search?q=Celtics) | `25K` |
-| 🔟 | [#TurnItAllTeal](https://twitter.com/search?q=%23TurnItAllTeal) | — |
+| 🥇 | [Good Thursday27K](https://twitter.com/search?q=Good%20Thursday) | `27K` |
+| 🥈 | [The Fed143K](https://twitter.com/search?q=The%20Fed) | `143K` |
+| 🥉 | [#XUMINGHAOxLouisVuitton](https://twitter.com/search?q=%23XUMINGHAOxLouisVuitton) | — |
+| 4️⃣ | [#THE8_VisionaryJourneys](https://twitter.com/search?q=%23THE8_VisionaryJourneys) | — |
+| 5️⃣ | [Arsenal656K](https://twitter.com/search?q=Arsenal) | `656K` |
+| 6️⃣ | [Sonic 4261K](https://twitter.com/search?q=Sonic%204) | `261K` |
+| 7️⃣ | [Asians112K](https://twitter.com/search?q=Asians) | `112K` |
+| 8️⃣ | [Tax the Rich104K](https://twitter.com/search?q=Tax%20the%20Rich) | `104K` |
+| 9️⃣ | [Warsh29K](https://twitter.com/search?q=Warsh) | `29K` |
+| 🔟 | [Happy Friday Eve](https://twitter.com/search?q=Happy%20Friday%20Eve) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-09 16:29 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-10 19:59 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-09 16:29 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-10 19:59 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 62462 | `TypeScript` | Chrome DevTools for coding agents |
-| 🥈 | [helm/helm](https://github.com/helm/helm) | 30800 | `Go` | The Kubernetes Package Manager |
-| 🥉 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 10281 | `Python` | Agent skill: design any process, idea, or problem into an ICM workspace … |
-| 4️⃣ | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | 83565 | `TypeScript` | 🌊 The original agent harness. Deploy intelligent multi-player swarms, co… |
-| 5️⃣ | [prettier/prettier](https://github.com/prettier/prettier) | 52783 | `JavaScript` | Prettier is an opinionated code formatter. |
-| 6️⃣ | [fluxcd/flux2](https://github.com/fluxcd/flux2) | 8772 | `Go` | Open and extensible continuous delivery solution for Kubernetes. Powered… |
-| 7️⃣ | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | 82642 | `Python` | Learn AI Engineering! Learn it. Build it. Ship it for others. |
-| 8️⃣ | [thesysdev/openui](https://github.com/thesysdev/openui) | 21814 | `TypeScript` | The Open Standard for Generative UI |
-| 9️⃣ | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | 79174 | `Java` | Free and Open Source, Distributed, RESTful Search Engine |
-| 🔟 | [nodejs/node](https://github.com/nodejs/node) | 123790 | `JavaScript` | Node.js JavaScript runtime ✨🐢🚀✨ |
+| 🥇 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 21114 | `Python` | Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台… |
+| 🥈 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 15708 | `Rust` | Open source inference engine that spreads models across your GPU, RAM, a… |
+| 🥉 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 35646 | `JavaScript` | Free, local plugin that keeps tool output out of your coding agent's con… |
+| 4️⃣ | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | 1235 | `Python` | Salesforce's curated collection of agent skills for building application… |
+| 5️⃣ | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 269869 | `Python` | The agent that grows with you |
+| 6️⃣ | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 69036 | `Python` | Hindsight: Agent Memory That Learns |
+| 7️⃣ | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | 10502 | `CSS` | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money wi… |
+| 8️⃣ | [zed-industries/gpui](https://github.com/zed-industries/gpui) | 4003 | `Rust` | A GPU-accelerated, open-source UI framework for Rust that combines immed… |
+| 9️⃣ | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91975 | `TypeScript` | Open-source real-time global intelligence dashboard, REST API, and MCP s… |
+| 🔟 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | 2791 | `TypeScript` | MiniMax Code: Delivering Intelligence Under Cost and Attention Constrain… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-09 16:29 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-10 19:59 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
