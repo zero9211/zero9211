@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Good Thursday27K](https://twitter.com/search?q=Good%20Thursday) | `27K` |
-| 🥈 | [The Fed143K](https://twitter.com/search?q=The%20Fed) | `143K` |
-| 🥉 | [#XUMINGHAOxLouisVuitton](https://twitter.com/search?q=%23XUMINGHAOxLouisVuitton) | — |
-| 4️⃣ | [#THE8_VisionaryJourneys](https://twitter.com/search?q=%23THE8_VisionaryJourneys) | — |
-| 5️⃣ | [Arsenal656K](https://twitter.com/search?q=Arsenal) | `656K` |
-| 6️⃣ | [Sonic 4261K](https://twitter.com/search?q=Sonic%204) | `261K` |
-| 7️⃣ | [Asians112K](https://twitter.com/search?q=Asians) | `112K` |
-| 8️⃣ | [Tax the Rich104K](https://twitter.com/search?q=Tax%20the%20Rich) | `104K` |
-| 9️⃣ | [Warsh29K](https://twitter.com/search?q=Warsh) | `29K` |
-| 🔟 | [Happy Friday Eve](https://twitter.com/search?q=Happy%20Friday%20Eve) | — |
+| 🥇 | [Punch108K](https://twitter.com/search?q=Punch) | `108K` |
+| 🥈 | [Good Friday41K](https://twitter.com/search?q=Good%20Friday) | `41K` |
+| 🥉 | [RED Friday](https://twitter.com/search?q=RED%20Friday) | — |
+| 4️⃣ | [First Fiona](https://twitter.com/search?q=First%20Fiona) | — |
+| 5️⃣ | [#PercyJackson22K](https://twitter.com/search?q=%23PercyJackson) | `22K` |
+| 6️⃣ | [Palestine379K](https://twitter.com/search?q=Palestine) | `379K` |
+| 7️⃣ | [Xbox314K](https://twitter.com/search?q=Xbox) | `314K` |
+| 8️⃣ | [#TheGameAwards509K](https://twitter.com/search?q=%23TheGameAwards) | `509K` |
+| 9️⃣ | [GOTY84K](https://twitter.com/search?q=GOTY) | `84K` |
+| 🔟 | [Nets24K](https://twitter.com/search?q=Nets) | `24K` |
 
 </details>
 
-<sub>🕐 更新于 2026-12-10 19:59 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-11 20:45 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-10 19:59 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-11 20:45 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 21114 | `Python` | Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台… |
-| 🥈 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 15708 | `Rust` | Open source inference engine that spreads models across your GPU, RAM, a… |
-| 🥉 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 35646 | `JavaScript` | Free, local plugin that keeps tool output out of your coding agent's con… |
-| 4️⃣ | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | 1235 | `Python` | Salesforce's curated collection of agent skills for building application… |
-| 5️⃣ | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 269869 | `Python` | The agent that grows with you |
-| 6️⃣ | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 69036 | `Python` | Hindsight: Agent Memory That Learns |
-| 7️⃣ | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | 10502 | `CSS` | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money wi… |
-| 8️⃣ | [zed-industries/gpui](https://github.com/zed-industries/gpui) | 4003 | `Rust` | A GPU-accelerated, open-source UI framework for Rust that combines immed… |
-| 9️⃣ | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91975 | `TypeScript` | Open-source real-time global intelligence dashboard, REST API, and MCP s… |
-| 🔟 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | 2791 | `TypeScript` | MiniMax Code: Delivering Intelligence Under Cost and Attention Constrain… |
+| 🥇 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 36170 | `JavaScript` | Free, local plugin that keeps tool output out of your coding agent's con… |
+| 🥈 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 84477 | `JavaScript` | A coding-agent skill for multi-phase security audits with independently … |
+| 🥉 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 22623 | `Python` | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插… |
+| 4️⃣ | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 92651 | `TypeScript` | Open-source real-time global intelligence dashboard, REST API, and MCP s… |
+| 5️⃣ | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 23336 | `Python` | 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aiho… |
+| 6️⃣ | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 70270 | `Python` | Hindsight: Agent Memory That Learns |
+| 7️⃣ | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | 1441 | `Python` | Salesforce's curated collection of agent skills for building application… |
+| 8️⃣ | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | 3207 | `TypeScript` | MiniMax Code: Delivering Intelligence Under Cost and Attention Constrain… |
+| 9️⃣ | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | 9935 | `Python` | Private AI agents for highly regulated teams, and for anyone who wants A… |
+| 🔟 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 208876 | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The b… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-10 19:59 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-11 20:45 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
