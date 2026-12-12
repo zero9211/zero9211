@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Punch108K](https://twitter.com/search?q=Punch) | `108K` |
-| 🥈 | [Good Friday41K](https://twitter.com/search?q=Good%20Friday) | `41K` |
-| 🥉 | [RED Friday](https://twitter.com/search?q=RED%20Friday) | — |
-| 4️⃣ | [First Fiona](https://twitter.com/search?q=First%20Fiona) | — |
-| 5️⃣ | [#PercyJackson22K](https://twitter.com/search?q=%23PercyJackson) | `22K` |
-| 6️⃣ | [Palestine379K](https://twitter.com/search?q=Palestine) | `379K` |
-| 7️⃣ | [Xbox314K](https://twitter.com/search?q=Xbox) | `314K` |
-| 8️⃣ | [#TheGameAwards509K](https://twitter.com/search?q=%23TheGameAwards) | `509K` |
-| 9️⃣ | [GOTY84K](https://twitter.com/search?q=GOTY) | `84K` |
-| 🔟 | [Nets24K](https://twitter.com/search?q=Nets) | `24K` |
+| 🥇 | [#Wrestlepalooza12K](https://twitter.com/search?q=%23Wrestlepalooza) | `12K` |
+| 🥈 | [Good Saturday21K](https://twitter.com/search?q=Good%20Saturday) | `21K` |
+| 🥉 | [Serbia31K](https://twitter.com/search?q=Serbia) | `31K` |
+| 4️⃣ | [Caturday](https://twitter.com/search?q=Caturday) | — |
+| 5️⃣ | [La MansiÃ³n VIP](https://twitter.com/search?q=La%20Mansi%C3%B3n%20VIP) | — |
+| 6️⃣ | [#AISOnlyyouwithJoongDunk166K](https://twitter.com/search?q=%23AISOnlyyouwithJoongDunk) | `166K` |
+| 7️⃣ | [JOONG DUNK OUR MELODY173K](https://twitter.com/search?q=JOONG%20DUNK%20OUR%20MELODY) | `173K` |
+| 8️⃣ | [#DOMIIA295K](https://twitter.com/search?q=%23DOMIIA) | `295K` |
+| 9️⃣ | [Astra135K](https://twitter.com/search?q=Astra) | `135K` |
+| 🔟 | [Papoose](https://twitter.com/search?q=Papoose) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-11 20:45 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-12 20:55 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-11 20:45 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-12 20:55 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 36170 | `JavaScript` | Free, local plugin that keeps tool output out of your coding agent's con… |
-| 🥈 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 84477 | `JavaScript` | A coding-agent skill for multi-phase security audits with independently … |
-| 🥉 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 22623 | `Python` | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插… |
-| 4️⃣ | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 92651 | `TypeScript` | Open-source real-time global intelligence dashboard, REST API, and MCP s… |
-| 5️⃣ | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | 23336 | `Python` | 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aiho… |
-| 6️⃣ | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | 70270 | `Python` | Hindsight: Agent Memory That Learns |
-| 7️⃣ | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | 1441 | `Python` | Salesforce's curated collection of agent skills for building application… |
-| 8️⃣ | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | 3207 | `TypeScript` | MiniMax Code: Delivering Intelligence Under Cost and Attention Constrain… |
-| 9️⃣ | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | 9935 | `Python` | Private AI agents for highly regulated teams, and for anyone who wants A… |
-| 🔟 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 208876 | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The b… |
+| 🥇 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 37422 | `JavaScript` | Free, local plugin that keeps tool output out of your coding agent's con… |
+| 🥈 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | 5710 | `Rust` | A GPU-accelerated, open-source UI framework for Rust that combines immed… |
+| 🥉 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | 23541 | `Python` | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插… |
+| 4️⃣ | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | 38566 | `Go` | ARTEX: AI autonomous penetration testing system. Self-hosted, model-agno… |
+| 5️⃣ | [PathOfBuildingCommunity/PathOfBuilding-PoE2](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2) | 2143 | `Lua` | — |
+| 6️⃣ | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 85859 | `JavaScript` | A coding-agent skill for multi-phase security audits with independently … |
+| 7️⃣ | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 93228 | `TypeScript` | Open-source real-time global intelligence dashboard, REST API, and MCP s… |
+| 8️⃣ | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | 15329 | `TypeScript` | The open, self-hostable alternative to closed AI bots. Production-ready,… |
+| 9️⃣ | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 270855 | `Python` | The agent that grows with you |
+| 🔟 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 209982 | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The b… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-11 20:45 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-12 20:55 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
