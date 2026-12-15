@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Packers80K](https://twitter.com/search?q=Packers) | `80K` |
-| 🥈 | [Good Monday24K](https://twitter.com/search?q=Good%20Monday) | `24K` |
-| 🥉 | [Josh Allen39K](https://twitter.com/search?q=Josh%20Allen) | `39K` |
-| 4️⃣ | [Bills116K](https://twitter.com/search?q=Bills) | `116K` |
-| 5️⃣ | [Matt LaFleur](https://twitter.com/search?q=Matt%20LaFleur) | — |
-| 6️⃣ | [WhatsApp307K](https://twitter.com/search?q=WhatsApp) | `307K` |
-| 7️⃣ | [Horner](https://twitter.com/search?q=Horner) | — |
-| 8️⃣ | [#MondayMotivation](https://twitter.com/search?q=%23MondayMotivation) | — |
-| 9️⃣ | [Chivas247K](https://twitter.com/search?q=Chivas) | `247K` |
-| 🔟 | [Cruz Azul150K](https://twitter.com/search?q=Cruz%20Azul) | `150K` |
+| 🥇 | [#PixVerseV7](https://twitter.com/search?q=%23PixVerseV7) | — |
+| 🥈 | [Aslan30K](https://twitter.com/search?q=Aslan) | `30K` |
+| 🥉 | [Bucky Irving](https://twitter.com/search?q=Bucky%20Irving) | — |
+| 4️⃣ | [Narnia19K](https://twitter.com/search?q=Narnia) | `19K` |
+| 5️⃣ | [Meryl Streep](https://twitter.com/search?q=Meryl%20Streep) | — |
+| 6️⃣ | [Bush47K](https://twitter.com/search?q=Bush) | `47K` |
+| 7️⃣ | [Taco Tuesday11K](https://twitter.com/search?q=Taco%20Tuesday) | `11K` |
+| 8️⃣ | [Good Tuesday42K](https://twitter.com/search?q=Good%20Tuesday) | `42K` |
+| 9️⃣ | [Embiid](https://twitter.com/search?q=Embiid) | — |
+| 🔟 | [Franklin Graham](https://twitter.com/search?q=Franklin%20Graham) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-14 19:29 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-16 01:33 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-14 19:29 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-16 01:33 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 102558 | `TypeScript` | Open-source AI video editor: edit your own footage, or create and remake… |
-| 🥈 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 39848 | `JavaScript` | Free, local plugin that keeps tool output out of your coding agent's con… |
-| 🥉 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | 4578 | `Go` | Open-source, self-hosted customer support desk in a single binary. A lig… |
-| 4️⃣ | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 12246 | `Rust` | Minecraft 26.3 rewritten in Rust. |
-| 5️⃣ | [openai/skills](https://github.com/openai/skills) | 29626 | `Python` | Skills Catalog for Codex |
-| 6️⃣ | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | 79604 | `Python` | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 oth… |
-| 7️⃣ | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 13896 | `TypeScript` | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-pla… |
-| 8️⃣ | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 40520 | `Rust` | Hundreds of models & providers. One command to find what runs on your ha… |
-| 9️⃣ | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 53759 | `TypeScript` | Shannon is an AI pentester for web applications and APIs. It analyzes yo… |
-| 🔟 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 271976 | `Python` | The agent that grows with you |
+| 🥇 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 15392 | `Python` | Autonomous Hacking Agent for Red Team |
+| 🥈 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 106276 | `TypeScript` | Open-source AI video editor: edit your own footage, or create and remake… |
+| 🥉 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 272822 | `Python` | The agent that grows with you |
+| 4️⃣ | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 13728 | `Rust` | Minecraft 26.3 rewritten in Rust. |
+| 5️⃣ | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 17149 | `TypeScript` | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-pla… |
+| 6️⃣ | [obra/superpowers](https://github.com/obra/superpowers) | 338337 | `Shell` | An agentic skills framework & software development methodology that work… |
+| 7️⃣ | [mksglu/context-mode](https://github.com/mksglu/context-mode) | 40993 | `JavaScript` | Free, local plugin that keeps tool output out of your coding agent's con… |
+| 8️⃣ | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | 49380 | `Python` | Kronos: A Foundation Model for the Language of Financial Markets |
+| 9️⃣ | [mattpocock/skills](https://github.com/mattpocock/skills) | 348014 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 🔟 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 1657 | `Rust` | A fast, native Microsoft Teams chat client. |
 
 </details>
 
-<sub>🕐 更新于 2026-12-14 19:29 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-16 01:33 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
