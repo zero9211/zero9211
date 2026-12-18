@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [#Survivor51](https://twitter.com/search?q=%23Survivor51) | — |
-| 🥈 | [#AEWDynamite](https://twitter.com/search?q=%23AEWDynamite) | — |
-| 🥉 | [Sharonda](https://twitter.com/search?q=Sharonda) | — |
-| 4️⃣ | [Sharonda](https://twitter.com/search?q=Sharonda) | — |
-| 5️⃣ | [Eric136K](https://twitter.com/search?q=Eric) | `136K` |
-| 6️⃣ | [#WorldsCollide11K](https://twitter.com/search?q=%23WorldsCollide) | `11K` |
-| 7️⃣ | [Kyle Fletcher](https://twitter.com/search?q=Kyle%20Fletcher) | — |
-| 8️⃣ | [Nick Wayne](https://twitter.com/search?q=Nick%20Wayne) | — |
-| 9️⃣ | [Wizards](https://twitter.com/search?q=Wizards) | — |
-| 🔟 | [Hauser](https://twitter.com/search?q=Hauser) | — |
+| 🥇 | [Chargers23K](https://twitter.com/search?q=Chargers) | `23K` |
+| 🥈 | [Mike McDaniel](https://twitter.com/search?q=Mike%20McDaniel) | — |
+| 🥉 | [Herbert21K](https://twitter.com/search?q=Herbert) | `21K` |
+| 4️⃣ | [#AvengersDoomsday247K](https://twitter.com/search?q=%23AvengersDoomsday) | `247K` |
+| 5️⃣ | [Epstein1.1M](https://twitter.com/search?q=Epstein) | `1.1M` |
+| 6️⃣ | [Purdy24K](https://twitter.com/search?q=Purdy) | `24K` |
+| 7️⃣ | [Maxey](https://twitter.com/search?q=Maxey) | — |
+| 8️⃣ | [#FTTB](https://twitter.com/search?q=%23FTTB) | — |
+| 9️⃣ | [#SFvsLAC](https://twitter.com/search?q=%23SFvsLAC) | — |
+| 🔟 | [Al Michaels](https://twitter.com/search?q=Al%20Michaels) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-17 11:52 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-18 11:08 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-17 11:52 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-18 11:08 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [openai/plugins](https://github.com/openai/plugins) | 10284 | `JavaScript` | OpenAI Plugins |
-| 🥈 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 2677 | `Rust` | A fast, native Microsoft Teams chat client. |
-| 🥉 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 108810 | `TypeScript` | Open-source AI video editor: edit your own footage, or create and remake… |
-| 4️⃣ | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 71502 | `HTML` | from vibe coding to agentic engineering - practice makes claude perfect |
-| 5️⃣ | [mattpocock/skills](https://github.com/mattpocock/skills) | 349818 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
-| 6️⃣ | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 18140 | `Python` | Autonomous Hacking Agent for Red Team |
-| 7️⃣ | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 1936 | `C#` | An open-source IDE for C# and .NET, built with Avalonia, for Windows, ma… |
-| 8️⃣ | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | 14899 | `Rust` | Minecraft 26.3 rewritten in Rust. |
-| 9️⃣ | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | 10982 | `Python` | — |
-| 🔟 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | 3394 | `Python` | Community maintained hardware plugin for vLLM on Huawei Ascend |
+| 🥇 | [openai/plugins](https://github.com/openai/plugins) | 11359 | `JavaScript` | OpenAI Plugins |
+| 🥈 | [mattpocock/skills](https://github.com/mattpocock/skills) | 350991 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 🥉 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 72638 | `HTML` | from vibe coding to agentic engineering - practice makes claude perfect |
+| 4️⃣ | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 6046 | `Python` | Skills for the Gemini API, SDK and model/agent interactions |
+| 5️⃣ | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 3087 | `Rust` | A fast, native Microsoft Teams chat client. |
+| 6️⃣ | [gofiber/fiber](https://github.com/gofiber/fiber) | 41000 | `Go` | ⚡️ Express inspired web framework written in Go |
+| 7️⃣ | [commaai/openpilot](https://github.com/commaai/openpilot) | 65399 | `Python` | openpilot is an operating system for robotics. Currently, it upgrades th… |
+| 8️⃣ | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 40843 | `Go` | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Ku… |
+| 9️⃣ | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 2181 | `C#` | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: ste… |
+| 🔟 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 19282 | `Python` | Autonomous Hacking Agent for Red Team |
 
 </details>
 
-<sub>🕐 更新于 2026-12-17 11:52 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-18 11:08 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
