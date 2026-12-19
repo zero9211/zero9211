@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Chargers23K](https://twitter.com/search?q=Chargers) | `23K` |
-| 🥈 | [Mike McDaniel](https://twitter.com/search?q=Mike%20McDaniel) | — |
-| 🥉 | [Herbert21K](https://twitter.com/search?q=Herbert) | `21K` |
-| 4️⃣ | [#AvengersDoomsday247K](https://twitter.com/search?q=%23AvengersDoomsday) | `247K` |
-| 5️⃣ | [Epstein1.1M](https://twitter.com/search?q=Epstein) | `1.1M` |
-| 6️⃣ | [Purdy24K](https://twitter.com/search?q=Purdy) | `24K` |
-| 7️⃣ | [Maxey](https://twitter.com/search?q=Maxey) | — |
-| 8️⃣ | [#FTTB](https://twitter.com/search?q=%23FTTB) | — |
-| 9️⃣ | [#SFvsLAC](https://twitter.com/search?q=%23SFvsLAC) | — |
-| 🔟 | [Al Michaels](https://twitter.com/search?q=Al%20Michaels) | — |
+| 🥇 | [Indiana47K](https://twitter.com/search?q=Indiana) | `47K` |
+| 🥈 | [Charlie Becker](https://twitter.com/search?q=Charlie%20Becker) | — |
+| 🥉 | [Josh Hoover](https://twitter.com/search?q=Josh%20Hoover) | — |
+| 4️⃣ | [#SmackDown](https://twitter.com/search?q=%23SmackDown) | — |
+| 5️⃣ | [Cignetti](https://twitter.com/search?q=Cignetti) | — |
+| 6️⃣ | [#iufb](https://twitter.com/search?q=%23iufb) | — |
+| 7️⃣ | [Provo](https://twitter.com/search?q=Provo) | — |
+| 8️⃣ | [Bear Bachmeier](https://twitter.com/search?q=Bear%20Bachmeier) | — |
+| 9️⃣ | [#IUvsBYU](https://twitter.com/search?q=%23IUvsBYU) | — |
+| 🔟 | [Hoosiers](https://twitter.com/search?q=Hoosiers) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-18 11:08 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-19 11:01 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-18 11:08 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-19 11:01 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [openai/plugins](https://github.com/openai/plugins) | 11359 | `JavaScript` | OpenAI Plugins |
-| 🥈 | [mattpocock/skills](https://github.com/mattpocock/skills) | 350991 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
-| 🥉 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 72638 | `HTML` | from vibe coding to agentic engineering - practice makes claude perfect |
-| 4️⃣ | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 6046 | `Python` | Skills for the Gemini API, SDK and model/agent interactions |
-| 5️⃣ | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | 3087 | `Rust` | A fast, native Microsoft Teams chat client. |
-| 6️⃣ | [gofiber/fiber](https://github.com/gofiber/fiber) | 41000 | `Go` | ⚡️ Express inspired web framework written in Go |
-| 7️⃣ | [commaai/openpilot](https://github.com/commaai/openpilot) | 65399 | `Python` | openpilot is an operating system for robotics. Currently, it upgrades th… |
-| 8️⃣ | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | 40843 | `Go` | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Ku… |
-| 9️⃣ | [Zaneris/passenger](https://github.com/Zaneris/passenger) | 2181 | `C#` | A free, open-source IDE for C# and .NET on Windows, macOS and Linux: ste… |
-| 🔟 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 19282 | `Python` | Autonomous Hacking Agent for Red Team |
+| 🥇 | [mattpocock/skills](https://github.com/mattpocock/skills) | 352121 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 🥈 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 4131 | `TypeScript` | Cinematic launch films and motion design from code, directed by your cod… |
+| 🥉 | [openai/plugins](https://github.com/openai/plugins) | 12039 | `JavaScript` | OpenAI Plugins |
+| 4️⃣ | [php/php-src](https://github.com/php/php-src) | 41995 | `C` | The PHP Interpreter |
+| 5️⃣ | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 6613 | `Python` | Skills for the Gemini API, SDK and model/agent interactions |
+| 6️⃣ | [commaai/openpilot](https://github.com/commaai/openpilot) | 65863 | `Python` | openpilot is an operating system for robotics. Currently, it upgrades th… |
+| 7️⃣ | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 73648 | `HTML` | from vibe coding to agentic engineering - practice makes claude perfect |
+| 8️⃣ | [obra/superpowers](https://github.com/obra/superpowers) | 340486 | `Shell` | An agentic skills framework & software development methodology that work… |
+| 9️⃣ | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | 4060 | `Java` | Open, Multi-modal Catalog for Data & AI |
+| 🔟 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 10612 | `Rust` | Open-source, local-first AI notepad for private meetings. Bot-free, loca… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-18 11:08 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-19 11:01 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
