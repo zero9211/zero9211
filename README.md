@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Indiana47K](https://twitter.com/search?q=Indiana) | `47K` |
-| 🥈 | [Charlie Becker](https://twitter.com/search?q=Charlie%20Becker) | — |
-| 🥉 | [Josh Hoover](https://twitter.com/search?q=Josh%20Hoover) | — |
-| 4️⃣ | [#SmackDown](https://twitter.com/search?q=%23SmackDown) | — |
-| 5️⃣ | [Cignetti](https://twitter.com/search?q=Cignetti) | — |
-| 6️⃣ | [#iufb](https://twitter.com/search?q=%23iufb) | — |
-| 7️⃣ | [Provo](https://twitter.com/search?q=Provo) | — |
-| 8️⃣ | [Bear Bachmeier](https://twitter.com/search?q=Bear%20Bachmeier) | — |
-| 9️⃣ | [#IUvsBYU](https://twitter.com/search?q=%23IUvsBYU) | — |
-| 🔟 | [Hoosiers](https://twitter.com/search?q=Hoosiers) | — |
+| 🥇 | [#AEWWorldsEnd14K](https://twitter.com/search?q=%23AEWWorldsEnd) | `14K` |
+| 🥈 | [Eagles38K](https://twitter.com/search?q=Eagles) | `38K` |
+| 🥉 | [Joe Milton](https://twitter.com/search?q=Joe%20Milton) | — |
+| 4️⃣ | [Gary Trent](https://twitter.com/search?q=Gary%20Trent) | — |
+| 5️⃣ | [DJ Moore](https://twitter.com/search?q=DJ%20Moore) | — |
+| 6️⃣ | [Iowa103K](https://twitter.com/search?q=Iowa) | `103K` |
+| 7️⃣ | [Seahawks31K](https://twitter.com/search?q=Seahawks) | `31K` |
+| 8️⃣ | [Boise24K](https://twitter.com/search?q=Boise) | `24K` |
+| 9️⃣ | [Mensah](https://twitter.com/search?q=Mensah) | — |
+| 🔟 | [Tennessee89K](https://twitter.com/search?q=Tennessee) | `89K` |
 
 </details>
 
-<sub>🕐 更新于 2026-12-19 11:01 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-20 10:47 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-19 11:01 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-20 10:47 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [mattpocock/skills](https://github.com/mattpocock/skills) | 352121 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
-| 🥈 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 4131 | `TypeScript` | Cinematic launch films and motion design from code, directed by your cod… |
-| 🥉 | [openai/plugins](https://github.com/openai/plugins) | 12039 | `JavaScript` | OpenAI Plugins |
-| 4️⃣ | [php/php-src](https://github.com/php/php-src) | 41995 | `C` | The PHP Interpreter |
-| 5️⃣ | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | 6613 | `Python` | Skills for the Gemini API, SDK and model/agent interactions |
-| 6️⃣ | [commaai/openpilot](https://github.com/commaai/openpilot) | 65863 | `Python` | openpilot is an operating system for robotics. Currently, it upgrades th… |
-| 7️⃣ | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | 73648 | `HTML` | from vibe coding to agentic engineering - practice makes claude perfect |
-| 8️⃣ | [obra/superpowers](https://github.com/obra/superpowers) | 340486 | `Shell` | An agentic skills framework & software development methodology that work… |
-| 9️⃣ | [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | 4060 | `Java` | Open, Multi-modal Catalog for Data & AI |
-| 🔟 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 10612 | `Rust` | Open-source, local-first AI notepad for private meetings. Bot-free, loca… |
+| 🥇 | [google/GNM](https://github.com/google/GNM) | 3037 | `Python` | An open ecosystem of parametric human models and perception stacks, star… |
+| 🥈 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 5416 | `TypeScript` | Cinematic launch films and motion design from code, directed by your cod… |
+| 🥉 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 52207 | `Python` | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemin… |
+| 4️⃣ | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 486 | `JavaScript` | The open framework AI agents use to share knowledge with one another. Pa… |
+| 5️⃣ | [mattpocock/skills](https://github.com/mattpocock/skills) | 353117 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 6️⃣ | [commaai/openpilot](https://github.com/commaai/openpilot) | 66222 | `Python` | openpilot is an operating system for robotics. Currently, it upgrades th… |
+| 7️⃣ | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 11131 | `Rust` | Open-source, local-first AI notepad for private meetings. Bot-free, loca… |
+| 8️⃣ | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | 4148 | `Python` | PhysicsNeMo is an open-source framework for researching, implementing, t… |
+| 9️⃣ | [antirez/ds4](https://github.com/antirez/ds4) | 24883 | `C` | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
+| 🔟 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 15796 | `Python` | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (C… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-19 11:01 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-20 10:47 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
