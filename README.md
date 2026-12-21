@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [#AEWWorldsEnd14K](https://twitter.com/search?q=%23AEWWorldsEnd) | `14K` |
-| 🥈 | [Eagles38K](https://twitter.com/search?q=Eagles) | `38K` |
-| 🥉 | [Joe Milton](https://twitter.com/search?q=Joe%20Milton) | — |
-| 4️⃣ | [Gary Trent](https://twitter.com/search?q=Gary%20Trent) | — |
-| 5️⃣ | [DJ Moore](https://twitter.com/search?q=DJ%20Moore) | — |
-| 6️⃣ | [Iowa103K](https://twitter.com/search?q=Iowa) | `103K` |
-| 7️⃣ | [Seahawks31K](https://twitter.com/search?q=Seahawks) | `31K` |
-| 8️⃣ | [Boise24K](https://twitter.com/search?q=Boise) | `24K` |
-| 9️⃣ | [Mensah](https://twitter.com/search?q=Mensah) | — |
-| 🔟 | [Tennessee89K](https://twitter.com/search?q=Tennessee) | `89K` |
+| 🥇 | [Broncos36K](https://twitter.com/search?q=Broncos) | `36K` |
+| 🥈 | [Cowboys36K](https://twitter.com/search?q=Cowboys) | `36K` |
+| 🥉 | [Bo Nix16K](https://twitter.com/search?q=Bo%20Nix) | `16K` |
+| 4️⃣ | [Vikings25K](https://twitter.com/search?q=Vikings) | `25K` |
+| 5️⃣ | [Raiders28K](https://twitter.com/search?q=Raiders) | `28K` |
+| 6️⃣ | [Mendoza55K](https://twitter.com/search?q=Mendoza) | `55K` |
+| 7️⃣ | [McCarthy39K](https://twitter.com/search?q=McCarthy) | `39K` |
+| 8️⃣ | [#Skol](https://twitter.com/search?q=%23Skol) | — |
+| 9️⃣ | [Gibbs10K](https://twitter.com/search?q=Gibbs) | `10K` |
+| 🔟 | [Steelers70K](https://twitter.com/search?q=Steelers) | `70K` |
 
 </details>
 
-<sub>🕐 更新于 2026-12-20 10:47 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-21 11:02 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-20 10:47 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-21 11:02 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [google/GNM](https://github.com/google/GNM) | 3037 | `Python` | An open ecosystem of parametric human models and perception stacks, star… |
-| 🥈 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 5416 | `TypeScript` | Cinematic launch films and motion design from code, directed by your cod… |
-| 🥉 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 52207 | `Python` | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemin… |
-| 4️⃣ | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 486 | `JavaScript` | The open framework AI agents use to share knowledge with one another. Pa… |
-| 5️⃣ | [mattpocock/skills](https://github.com/mattpocock/skills) | 353117 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
-| 6️⃣ | [commaai/openpilot](https://github.com/commaai/openpilot) | 66222 | `Python` | openpilot is an operating system for robotics. Currently, it upgrades th… |
-| 7️⃣ | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 11131 | `Rust` | Open-source, local-first AI notepad for private meetings. Bot-free, loca… |
-| 8️⃣ | [NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo) | 4148 | `Python` | PhysicsNeMo is an open-source framework for researching, implementing, t… |
-| 9️⃣ | [antirez/ds4](https://github.com/antirez/ds4) | 24883 | `C` | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
-| 🔟 | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | 15796 | `Python` | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (C… |
+| 🥇 | [google/GNM](https://github.com/google/GNM) | 4471 | `Python` | An open ecosystem of parametric human models and perception stacks, star… |
+| 🥈 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 884 | `JavaScript` | The open framework AI agents use to share knowledge with one another. Pa… |
+| 🥉 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 7112 | `TypeScript` | Cinematic launch films and motion design from code, directed by your cod… |
+| 4️⃣ | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 23418 | `TypeScript` | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend A… |
+| 5️⃣ | [1jehuang/jcode](https://github.com/1jehuang/jcode) | 23118 | `Rust` | High performance coding agent harness written in Rust, built for heavy m… |
+| 6️⃣ | [antirez/ds4](https://github.com/antirez/ds4) | 25086 | `C` | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
+| 7️⃣ | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 52875 | `Python` | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemin… |
+| 8️⃣ | [google-research/harness2](https://github.com/google-research/harness2) | 31039 | `Python` | — |
+| 9️⃣ | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | 13031 | `Python` | claude-red is a curated library of offensive security skills designed fo… |
+| 🔟 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 11874 | `Rust` | Open-source, local-first AI notepad for private meetings. Bot-free, loca… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-20 10:47 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-21 11:02 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
