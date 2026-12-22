@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Broncos36K](https://twitter.com/search?q=Broncos) | `36K` |
-| 🥈 | [Cowboys36K](https://twitter.com/search?q=Cowboys) | `36K` |
-| 🥉 | [Bo Nix16K](https://twitter.com/search?q=Bo%20Nix) | `16K` |
-| 4️⃣ | [Vikings25K](https://twitter.com/search?q=Vikings) | `25K` |
-| 5️⃣ | [Raiders28K](https://twitter.com/search?q=Raiders) | `28K` |
-| 6️⃣ | [Mendoza55K](https://twitter.com/search?q=Mendoza) | `55K` |
-| 7️⃣ | [McCarthy39K](https://twitter.com/search?q=McCarthy) | `39K` |
-| 8️⃣ | [#Skol](https://twitter.com/search?q=%23Skol) | — |
-| 9️⃣ | [Gibbs10K](https://twitter.com/search?q=Gibbs) | `10K` |
-| 🔟 | [Steelers70K](https://twitter.com/search?q=Steelers) | `70K` |
+| 🥇 | [Chiefs65K](https://twitter.com/search?q=Chiefs) | `65K` |
+| 🥈 | [Patriots55K](https://twitter.com/search?q=Patriots) | `55K` |
+| 🥉 | [Mahomes22K](https://twitter.com/search?q=Mahomes) | `22K` |
+| 4️⃣ | [Devito](https://twitter.com/search?q=Devito) | — |
+| 5️⃣ | [#NEvsKC](https://twitter.com/search?q=%23NEvsKC) | — |
+| 6️⃣ | [#WWERaw19K](https://twitter.com/search?q=%23WWERaw) | `19K` |
+| 7️⃣ | [Nike73K](https://twitter.com/search?q=Nike) | `73K` |
+| 8️⃣ | [Pats13K](https://twitter.com/search?q=Pats) | `13K` |
+| 9️⃣ | [Chris Jones](https://twitter.com/search?q=Chris%20Jones) | — |
+| 🔟 | [Red Cross16K](https://twitter.com/search?q=Red%20Cross) | `16K` |
 
 </details>
 
-<sub>🕐 更新于 2026-12-21 11:02 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-22 12:49 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-21 11:02 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-22 12:49 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [google/GNM](https://github.com/google/GNM) | 4471 | `Python` | An open ecosystem of parametric human models and perception stacks, star… |
-| 🥈 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 884 | `JavaScript` | The open framework AI agents use to share knowledge with one another. Pa… |
-| 🥉 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 7112 | `TypeScript` | Cinematic launch films and motion design from code, directed by your cod… |
-| 4️⃣ | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | 23418 | `TypeScript` | AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend A… |
-| 5️⃣ | [1jehuang/jcode](https://github.com/1jehuang/jcode) | 23118 | `Rust` | High performance coding agent harness written in Rust, built for heavy m… |
-| 6️⃣ | [antirez/ds4](https://github.com/antirez/ds4) | 25086 | `C` | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm |
-| 7️⃣ | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 52875 | `Python` | 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemin… |
-| 8️⃣ | [google-research/harness2](https://github.com/google-research/harness2) | 31039 | `Python` | — |
-| 9️⃣ | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | 13031 | `Python` | claude-red is a curated library of offensive security skills designed fo… |
-| 🔟 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 11874 | `Rust` | Open-source, local-first AI notepad for private meetings. Bot-free, loca… |
+| 🥇 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 53602 | `Python` | 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemin… |
+| 🥈 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 9227 | `TypeScript` | Cinematic launch films and motion design from code, directed by your cod… |
+| 🥉 | [google/GNM](https://github.com/google/GNM) | 7054 | `Python` | An open ecosystem of parametric human models and perception stacks, star… |
+| 4️⃣ | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | 4268 | `TypeScript` | The #1 Open Source Pentest Harness |
+| 5️⃣ | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | 133438 | `Python` | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voi… |
+| 6️⃣ | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 12701 | `Rust` | Open-source, local-first AI notepad for private meetings. Bot-free, loca… |
+| 7️⃣ | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 41856 | `Python` | "Vibe-Trading: Your Personal Trading Agent" |
+| 8️⃣ | [NVIDIA/garak](https://github.com/NVIDIA/garak) | 12039 | `Python` | the LLM vulnerability scanner |
+| 9️⃣ | [scenario-labs/skills](https://github.com/scenario-labs/skills) | 5796 | `Python` | Get production-ready images, video, audio, and 3D from any AI agent: ski… |
+| 🔟 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | 326401 | `JavaScript` | The agent harness performance optimization system. Skills, instincts, me… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-21 11:02 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-22 12:49 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
