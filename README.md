@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Clint Eastwood279K](https://twitter.com/search?q=Clint%20Eastwood) | `279K` |
-| 🥈 | [Gran Torino](https://twitter.com/search?q=Gran%20Torino) | — |
-| 🥉 | [The Good59K](https://twitter.com/search?q=The%20Good) | `59K` |
-| 4️⃣ | [Unforgiven](https://twitter.com/search?q=Unforgiven) | — |
-| 5️⃣ | [The Outlaw Josey Wales](https://twitter.com/search?q=The%20Outlaw%20Josey%20Wales) | — |
-| 6️⃣ | [Carmel](https://twitter.com/search?q=Carmel) | — |
-| 7️⃣ | [Million Dollar Baby](https://twitter.com/search?q=Million%20Dollar%20Baby) | — |
-| 8️⃣ | [Pale Rider](https://twitter.com/search?q=Pale%20Rider) | — |
-| 9️⃣ | [Rawhide](https://twitter.com/search?q=Rawhide) | — |
-| 🔟 | [Play Misty for Me](https://twitter.com/search?q=Play%20Misty%20for%20Me) | — |
+| 🥇 | [#AEWDynamite16K](https://twitter.com/search?q=%23AEWDynamite) | `16K` |
+| 🥈 | [Knicks16K](https://twitter.com/search?q=Knicks) | `16K` |
+| 🥉 | [Mustafa Ali](https://twitter.com/search?q=Mustafa%20Ali) | — |
+| 4️⃣ | [Tatum23K](https://twitter.com/search?q=Tatum) | `23K` |
+| 5️⃣ | [Jrue](https://twitter.com/search?q=Jrue) | — |
+| 6️⃣ | [Nick Wayne](https://twitter.com/search?q=Nick%20Wayne) | — |
+| 7️⃣ | [#RHOSLC](https://twitter.com/search?q=%23RHOSLC) | — |
+| 8️⃣ | [Christmas Eve195K](https://twitter.com/search?q=Christmas%20Eve) | `195K` |
+| 9️⃣ | [Buddy Hield](https://twitter.com/search?q=Buddy%20Hield) | — |
+| 🔟 | [Darby](https://twitter.com/search?q=Darby) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-23 11:58 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-24 12:02 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-23 11:58 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-24 12:02 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 9169 | `Python` | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desk… |
-| 🥈 | [google/GNM](https://github.com/google/GNM) | 8364 | `Python` | An open ecosystem of parametric human models and perception stacks, star… |
-| 🥉 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | 12221 | `C++` | A high-performance distributed file system designed to address the chall… |
-| 4️⃣ | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 8101 | `Python` | Reverse engineer any website into a typed API client. Works with Claude … |
-| 5️⃣ | [google/skills](https://github.com/google/skills) | 26789 | `Python` | Agent Skills for Google products and technologies |
-| 6️⃣ | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 54271 | `Python` | 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemin… |
-| 7️⃣ | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | 42540 | `Python` | "Vibe-Trading: Your Personal Trading Agent" |
-| 8️⃣ | [NVIDIA/garak](https://github.com/NVIDIA/garak) | 12595 | `Python` | the LLM vulnerability scanner |
-| 9️⃣ | [google-research/harness2](https://github.com/google-research/harness2) | 32556 | `Python` | — |
-| 🔟 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60070 | `Go` | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid archit… |
+| 🥇 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | 29622 | `Python` | The open source AI engineering platform for agents, LLMs, and ML models.… |
+| 🥈 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | 30231 | `Python` | Data validation using Python type hints |
+| 🥉 | [apache/kafka](https://github.com/apache/kafka) | 34475 | `Java` | Apache Kafka - A distributed event streaming platform |
+| 4️⃣ | [solidjs/solid](https://github.com/solidjs/solid) | 37218 | `TypeScript` | A declarative, efficient, and flexible JavaScript library for building u… |
+| 5️⃣ | [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90255 | `JavaScript` | web development for the rest of us |
+| 6️⃣ | [golang/go](https://github.com/golang/go) | 138428 | `Go` | The Go programming language |
+| 7️⃣ | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 29188 | `C++` | Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM)… |
+| 8️⃣ | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99449 | `Python` | A high-throughput and memory-efficient inference and serving engine for … |
+| 9️⃣ | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 215197 | `TypeScript` | Fair-code workflow automation platform with native AI capabilities. Comb… |
+| 🔟 | [electron/electron](https://github.com/electron/electron) | 124547 | `C++` | Build cross-platform desktop apps with JavaScript, HTML, and CSS |
 
 </details>
 
-<sub>🕐 更新于 2026-12-23 11:58 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-24 12:02 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
