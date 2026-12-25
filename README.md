@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [#AEWDynamite16K](https://twitter.com/search?q=%23AEWDynamite) | `16K` |
-| 🥈 | [Knicks16K](https://twitter.com/search?q=Knicks) | `16K` |
-| 🥉 | [Mustafa Ali](https://twitter.com/search?q=Mustafa%20Ali) | — |
-| 4️⃣ | [Tatum23K](https://twitter.com/search?q=Tatum) | `23K` |
-| 5️⃣ | [Jrue](https://twitter.com/search?q=Jrue) | — |
-| 6️⃣ | [Nick Wayne](https://twitter.com/search?q=Nick%20Wayne) | — |
-| 7️⃣ | [#RHOSLC](https://twitter.com/search?q=%23RHOSLC) | — |
-| 8️⃣ | [Christmas Eve195K](https://twitter.com/search?q=Christmas%20Eve) | `195K` |
-| 9️⃣ | [Buddy Hield](https://twitter.com/search?q=Buddy%20Hield) | — |
-| 🔟 | [Darby](https://twitter.com/search?q=Darby) | — |
+| 🥇 | [Christmas10M](https://twitter.com/search?q=Christmas) | `10M` |
+| 🥈 | [Jake Paul122K](https://twitter.com/search?q=Jake%20Paul) | `122K` |
+| 🥉 | [Santa986K](https://twitter.com/search?q=Santa) | `986K` |
+| 4️⃣ | [Texans18K](https://twitter.com/search?q=Texans) | `18K` |
+| 5️⃣ | [Tanner McKee](https://twitter.com/search?q=Tanner%20McKee) | — |
+| 6️⃣ | [Feliz Navidad596K](https://twitter.com/search?q=Feliz%20Navidad) | `596K` |
+| 7️⃣ | [#ProBowlVote272K](https://twitter.com/search?q=%23ProBowlVote) | `272K` |
+| 8️⃣ | [UNLV](https://twitter.com/search?q=UNLV) | — |
+| 9️⃣ | [Foster Moreau](https://twitter.com/search?q=Foster%20Moreau) | — |
+| 🔟 | [Die Hard18K](https://twitter.com/search?q=Die%20Hard) | `18K` |
 
 </details>
 
-<sub>🕐 更新于 2026-12-24 12:02 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-25 11:49 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-24 12:02 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-25 11:49 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [mlflow/mlflow](https://github.com/mlflow/mlflow) | 29622 | `Python` | The open source AI engineering platform for agents, LLMs, and ML models.… |
-| 🥈 | [pydantic/pydantic](https://github.com/pydantic/pydantic) | 30231 | `Python` | Data validation using Python type hints |
-| 🥉 | [apache/kafka](https://github.com/apache/kafka) | 34475 | `Java` | Apache Kafka - A distributed event streaming platform |
-| 4️⃣ | [solidjs/solid](https://github.com/solidjs/solid) | 37218 | `TypeScript` | A declarative, efficient, and flexible JavaScript library for building u… |
-| 5️⃣ | [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90255 | `JavaScript` | web development for the rest of us |
-| 6️⃣ | [golang/go](https://github.com/golang/go) | 138428 | `Go` | The Go programming language |
-| 7️⃣ | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 29188 | `C++` | Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM)… |
-| 8️⃣ | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 99449 | `Python` | A high-throughput and memory-efficient inference and serving engine for … |
-| 9️⃣ | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 215197 | `TypeScript` | Fair-code workflow automation platform with native AI capabilities. Comb… |
-| 🔟 | [electron/electron](https://github.com/electron/electron) | 124547 | `C++` | Build cross-platform desktop apps with JavaScript, HTML, and CSS |
+| 🥇 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 170328 | `Python` | An AI skill that provides design intelligence for building professional … |
+| 🥈 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | 9518 | `JavaScript` | Skills, prompts, and scripts used to build and reproduce Gemini model de… |
+| 🥉 | [google/skills](https://github.com/google/skills) | 27505 | `Python` | Agent Skills for Google products and technologies |
+| 4️⃣ | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 12436 | `Python` | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desk… |
+| 5️⃣ | [earendil-works/pi](https://github.com/earendil-works/pi) | 129469 | `TypeScript` | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| 6️⃣ | [stablyai/orca](https://github.com/stablyai/orca) | 211334 | `TypeScript` | Orca lets you run a fleet of bots with your own subscription (e.g. Claud… |
+| 7️⃣ | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 10254 | `Python` | Reverse engineer any website into a typed API client. Works with Claude … |
+| 8️⃣ | [f/prompts.chat](https://github.com/f/prompts.chat) | 181236 | `MDX` | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts fro… |
+| 9️⃣ | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 102033 | `Python` | real time face swap and one-click video deepfake with only a single imag… |
+| 🔟 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60910 | `Go` | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid archit… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-24 12:02 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-25 11:49 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
