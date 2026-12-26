@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Christmas10M](https://twitter.com/search?q=Christmas) | `10M` |
-| 🥈 | [Jake Paul122K](https://twitter.com/search?q=Jake%20Paul) | `122K` |
-| 🥉 | [Santa986K](https://twitter.com/search?q=Santa) | `986K` |
-| 4️⃣ | [Texans18K](https://twitter.com/search?q=Texans) | `18K` |
-| 5️⃣ | [Tanner McKee](https://twitter.com/search?q=Tanner%20McKee) | — |
-| 6️⃣ | [Feliz Navidad596K](https://twitter.com/search?q=Feliz%20Navidad) | `596K` |
-| 7️⃣ | [#ProBowlVote272K](https://twitter.com/search?q=%23ProBowlVote) | `272K` |
-| 8️⃣ | [UNLV](https://twitter.com/search?q=UNLV) | — |
-| 9️⃣ | [Foster Moreau](https://twitter.com/search?q=Foster%20Moreau) | — |
-| 🔟 | [Die Hard18K](https://twitter.com/search?q=Die%20Hard) | `18K` |
+| 🥇 | [Josh Allen36K](https://twitter.com/search?q=Josh%20Allen) | `36K` |
+| 🥈 | [Bills102K](https://twitter.com/search?q=Bills) | `102K` |
+| 🥉 | [Broncos54K](https://twitter.com/search?q=Broncos) | `54K` |
+| 4️⃣ | [Rams22K](https://twitter.com/search?q=Rams) | `22K` |
+| 5️⃣ | [DJ Moore17K](https://twitter.com/search?q=DJ%20Moore) | `17K` |
+| 6️⃣ | [Seahawks27K](https://twitter.com/search?q=Seahawks) | `27K` |
+| 7️⃣ | [#SmackDown](https://twitter.com/search?q=%23SmackDown) | — |
+| 8️⃣ | [Stafford](https://twitter.com/search?q=Stafford) | — |
+| 9️⃣ | [Bo Nix12K](https://twitter.com/search?q=Bo%20Nix) | `12K` |
+| 🔟 | [Denver27K](https://twitter.com/search?q=Denver) | `27K` |
 
 </details>
 
-<sub>🕐 更新于 2026-12-25 11:49 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-26 11:47 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-25 11:49 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-26 11:47 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 170328 | `Python` | An AI skill that provides design intelligence for building professional … |
-| 🥈 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | 9518 | `JavaScript` | Skills, prompts, and scripts used to build and reproduce Gemini model de… |
-| 🥉 | [google/skills](https://github.com/google/skills) | 27505 | `Python` | Agent Skills for Google products and technologies |
-| 4️⃣ | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 12436 | `Python` | NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desk… |
-| 5️⃣ | [earendil-works/pi](https://github.com/earendil-works/pi) | 129469 | `TypeScript` | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
-| 6️⃣ | [stablyai/orca](https://github.com/stablyai/orca) | 211334 | `TypeScript` | Orca lets you run a fleet of bots with your own subscription (e.g. Claud… |
-| 7️⃣ | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 10254 | `Python` | Reverse engineer any website into a typed API client. Works with Claude … |
-| 8️⃣ | [f/prompts.chat](https://github.com/f/prompts.chat) | 181236 | `MDX` | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts fro… |
-| 9️⃣ | [hacksider/Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) | 102033 | `Python` | real time face swap and one-click video deepfake with only a single imag… |
-| 🔟 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 60910 | `Go` | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid archit… |
+| 🥇 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 18296 | `Python` | 📡 Your own AI-powered news radar. Generates daily briefings in English &… |
+| 🥈 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) | 77982 | `Dart` | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行… |
+| 🥉 | [google-gemini/demolab](https://github.com/google-gemini/demolab) | 10266 | `JavaScript` | Skills, prompts, and scripts used to build and reproduce Gemini model de… |
+| 4️⃣ | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 61320 | `Go` | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid archit… |
+| 5️⃣ | [mlflow/mlflow](https://github.com/mlflow/mlflow) | 30352 | `Python` | The open source AI engineering platform for agents, LLMs, and ML models.… |
+| 6️⃣ | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 171923 | `Python` | An AI skill that provides design intelligence for building professional … |
+| 7️⃣ | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 11706 | `Python` | Reverse engineer any website into a typed API client. Works with Claude … |
+| 8️⃣ | [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) | 3811 | `C` | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assis… |
+| 9️⃣ | [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI) | 9706 | `TypeScript` | DSH's officially top-recommended TUI plugin — high performance, low over… |
+| 🔟 | [pydantic/monty](https://github.com/pydantic/monty) | 10267 | `Rust` | A secure Python sandbox, written in Rust, for code written by AI. |
 
 </details>
 
-<sub>🕐 更新于 2026-12-25 11:49 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-26 11:47 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
