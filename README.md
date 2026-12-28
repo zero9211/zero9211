@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Cuba1M](https://twitter.com/search?q=Cuba) | `1M` |
-| 🥈 | [Anthony Richardson11K](https://twitter.com/search?q=Anthony%20Richardson) | `11K` |
-| 🥉 | [Colts23K](https://twitter.com/search?q=Colts) | `23K` |
-| 4️⃣ | [Dan Quinn](https://twitter.com/search?q=Dan%20Quinn) | — |
-| 5️⃣ | [Bengals33K](https://twitter.com/search?q=Bengals) | `33K` |
-| 6️⃣ | [#SKOL](https://twitter.com/search?q=%23SKOL) | — |
-| 7️⃣ | [#RaiseHail](https://twitter.com/search?q=%23RaiseHail) | — |
-| 8️⃣ | [#AEWCollision](https://twitter.com/search?q=%23AEWCollision) | — |
-| 9️⃣ | [Kwanzaa33K](https://twitter.com/search?q=Kwanzaa) | `33K` |
-| 🔟 | [#WASvsMIN](https://twitter.com/search?q=%23WASvsMIN) | — |
+| 🥇 | [Cowboys30K](https://twitter.com/search?q=Cowboys) | `30K` |
+| 🥈 | [Chiefs97K](https://twitter.com/search?q=Chiefs) | `97K` |
+| 🥉 | [49ers55K](https://twitter.com/search?q=49ers) | `55K` |
+| 4️⃣ | [Purdy38K](https://twitter.com/search?q=Purdy) | `38K` |
+| 5️⃣ | [Niners18K](https://twitter.com/search?q=Niners) | `18K` |
+| 6️⃣ | [Jags](https://twitter.com/search?q=Jags) | — |
+| 7️⃣ | [#JSN4MVP](https://twitter.com/search?q=%23JSN4MVP) | — |
+| 8️⃣ | [Shanahan17K](https://twitter.com/search?q=Shanahan) | `17K` |
+| 9️⃣ | [Parker Washington](https://twitter.com/search?q=Parker%20Washington) | — |
+| 🔟 | [#JAXvsDAL](https://twitter.com/search?q=%23JAXvsDAL) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-27 11:21 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-28 11:51 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-27 11:21 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-28 11:51 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 19751 | `Python` | 📡 Your own AI-powered news radar. Generates daily briefings in English &… |
-| 🥈 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 8123 | `Python` | Agent skills that turn a request into 2D game art: characters, moves, ma… |
-| 🥉 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 173118 | `Python` | An AI skill that provides design intelligence for building professional … |
-| 4️⃣ | [google/or-tools](https://github.com/google/or-tools) | 15388 | `C++` | Google's Operations Research tools: |
-| 5️⃣ | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | 13055 | `Python` | Reverse engineer any website into a typed API client. Works with Claude … |
-| 6️⃣ | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action) | 11043 | `TypeScript` | — |
-| 7️⃣ | [thesysdev/openui](https://github.com/thesysdev/openui) | 26881 | `TypeScript` | The Open Standard for Generative UI |
-| 8️⃣ | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | 61946 | `Go` | Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid archit… |
-| 9️⃣ | [google-gemini/demolab](https://github.com/google-gemini/demolab) | 10830 | `JavaScript` | Skills, prompts, and scripts used to build and reproduce Gemini model de… |
-| 🔟 | [future-agi/future-agi](https://github.com/future-agi/future-agi) | 6533 | `Python` | Open-source, end-to-end platform for evaluating, observing, and improvin… |
+| 🥇 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 21408 | `Python` | 📡 Your own AI-powered news radar. Generates daily briefings in English &… |
+| 🥈 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 9329 | `Python` | Agent skills that turn a request into 2D game art: characters, moves, ma… |
+| 🥉 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 127119 | `Python` | Give your AI agent eyes to see the entire internet. Read & search Twitte… |
+| 4️⃣ | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | 8188 | `Python` | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write h… |
+| 5️⃣ | [google/or-tools](https://github.com/google/or-tools) | 16072 | `C++` | Google's Operations Research tools: |
+| 6️⃣ | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 87399 | `Python` | Transforms complex documents like PDFs and Office docs into LLM-ready ma… |
+| 7️⃣ | [google-gemini/demolab](https://github.com/google-gemini/demolab) | 11402 | `JavaScript` | Skills, prompts, and scripts used to build and reproduce Gemini model de… |
+| 8️⃣ | [openai/whisper](https://github.com/openai/whisper) | 116418 | `Python` | Robust Speech Recognition via Large-Scale Weak Supervision |
+| 9️⃣ | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 1298 | `Python` | Open-source anti-detect fingerprint browser built on patched Chromium — … |
+| 🔟 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | 14891 | `JavaScript` | We're rebuilding and open-sourcing the world’s software from scratch. |
 
 </details>
 
-<sub>🕐 更新于 2026-12-27 11:21 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-28 11:51 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
