@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Cowboys30K](https://twitter.com/search?q=Cowboys) | `30K` |
-| 🥈 | [Chiefs97K](https://twitter.com/search?q=Chiefs) | `97K` |
-| 🥉 | [49ers55K](https://twitter.com/search?q=49ers) | `55K` |
-| 4️⃣ | [Purdy38K](https://twitter.com/search?q=Purdy) | `38K` |
-| 5️⃣ | [Niners18K](https://twitter.com/search?q=Niners) | `18K` |
-| 6️⃣ | [Jags](https://twitter.com/search?q=Jags) | — |
-| 7️⃣ | [#JSN4MVP](https://twitter.com/search?q=%23JSN4MVP) | — |
-| 8️⃣ | [Shanahan17K](https://twitter.com/search?q=Shanahan) | `17K` |
-| 9️⃣ | [Parker Washington](https://twitter.com/search?q=Parker%20Washington) | — |
-| 🔟 | [#JAXvsDAL](https://twitter.com/search?q=%23JAXvsDAL) | — |
+| 🥇 | [Giants60K](https://twitter.com/search?q=Giants) | `60K` |
+| 🥈 | [Giants60K](https://twitter.com/search?q=Giants) | `60K` |
+| 🥉 | [Nabers15K](https://twitter.com/search?q=Nabers) | `15K` |
+| 4️⃣ | [JJ McCarthy](https://twitter.com/search?q=JJ%20McCarthy) | — |
+| 5️⃣ | [Gibbs38K](https://twitter.com/search?q=Gibbs) | `38K` |
+| 6️⃣ | [Jameis](https://twitter.com/search?q=Jameis) | — |
+| 7️⃣ | [Harbaugh](https://twitter.com/search?q=Harbaugh) | — |
+| 8️⃣ | [#NYGvsDET](https://twitter.com/search?q=%23NYGvsDET) | — |
+| 9️⃣ | [#OnePride](https://twitter.com/search?q=%23OnePride) | — |
+| 🔟 | [Goff](https://twitter.com/search?q=Goff) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-28 11:51 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-29 13:15 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-28 11:51 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-29 13:15 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 21408 | `Python` | 📡 Your own AI-powered news radar. Generates daily briefings in English &… |
-| 🥈 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 9329 | `Python` | Agent skills that turn a request into 2D game art: characters, moves, ma… |
-| 🥉 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 127119 | `Python` | Give your AI agent eyes to see the entire internet. Read & search Twitte… |
-| 4️⃣ | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills) | 8188 | `Python` | Claude skills for LinkedIn. 12 Claude Code and Codex skills that write h… |
-| 5️⃣ | [google/or-tools](https://github.com/google/or-tools) | 16072 | `C++` | Google's Operations Research tools: |
-| 6️⃣ | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 87399 | `Python` | Transforms complex documents like PDFs and Office docs into LLM-ready ma… |
-| 7️⃣ | [google-gemini/demolab](https://github.com/google-gemini/demolab) | 11402 | `JavaScript` | Skills, prompts, and scripts used to build and reproduce Gemini model de… |
-| 8️⃣ | [openai/whisper](https://github.com/openai/whisper) | 116418 | `Python` | Robust Speech Recognition via Large-Scale Weak Supervision |
-| 9️⃣ | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 1298 | `Python` | Open-source anti-detect fingerprint browser built on patched Chromium — … |
-| 🔟 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | 14891 | `JavaScript` | We're rebuilding and open-sourcing the world’s software from scratch. |
+| 🥇 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 11294 | `Python` | Agent skills that turn a request into 2D game art: characters, moves, ma… |
+| 🥈 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 22906 | `Python` | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷… |
+| 🥉 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 4077 | `Rust` | Open source WeChat client alternative for desktop, CLI, API & AI agents … |
+| 4️⃣ | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 28647 | `Python` | Autonomous Hacking Agent for Red Team |
+| 5️⃣ | [NVIDIA/warp](https://github.com/NVIDIA/warp) | 8798 | `Python` | A Python framework for GPU-accelerated simulation, robotics, and machine… |
+| 6️⃣ | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | 2765 | `TypeScript` | Bring agents to mobile. Deploy real iPhones and Android devices in the c… |
+| 7️⃣ | [google/or-tools](https://github.com/google/or-tools) | 16656 | `C++` | Google's Operations Research tools: |
+| 8️⃣ | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 1823 | `Python` | Open-source anti-detect fingerprint browser built on patched Chromium — … |
+| 9️⃣ | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 128995 | `Python` | Give your AI agent eyes to see the entire internet. Read & search Twitte… |
+| 🔟 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 88556 | `Python` | Transforms complex documents like PDFs and Office docs into LLM-ready ma… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-28 11:51 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-29 13:15 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
