@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Giants60K](https://twitter.com/search?q=Giants) | `60K` |
-| 🥈 | [Giants60K](https://twitter.com/search?q=Giants) | `60K` |
-| 🥉 | [Nabers15K](https://twitter.com/search?q=Nabers) | `15K` |
-| 4️⃣ | [JJ McCarthy](https://twitter.com/search?q=JJ%20McCarthy) | — |
-| 5️⃣ | [Gibbs38K](https://twitter.com/search?q=Gibbs) | `38K` |
-| 6️⃣ | [Jameis](https://twitter.com/search?q=Jameis) | — |
-| 7️⃣ | [Harbaugh](https://twitter.com/search?q=Harbaugh) | — |
-| 8️⃣ | [#NYGvsDET](https://twitter.com/search?q=%23NYGvsDET) | — |
-| 9️⃣ | [#OnePride](https://twitter.com/search?q=%23OnePride) | — |
-| 🔟 | [Goff](https://twitter.com/search?q=Goff) | — |
+| 🥇 | [Cooper Flagg13K](https://twitter.com/search?q=Cooper%20Flagg) | `13K` |
+| 🥈 | [Clemson15K](https://twitter.com/search?q=Clemson) | `15K` |
+| 🥉 | [#PopTartsBowl](https://twitter.com/search?q=%23PopTartsBowl) | — |
+| 4️⃣ | [Dabo](https://twitter.com/search?q=Dabo) | — |
+| 5️⃣ | [Schumer71K](https://twitter.com/search?q=Schumer) | `71K` |
+| 6️⃣ | [#WWENXT](https://twitter.com/search?q=%23WWENXT) | — |
+| 7️⃣ | [Fetterman42K](https://twitter.com/search?q=Fetterman) | `42K` |
+| 8️⃣ | [Pacers](https://twitter.com/search?q=Pacers) | — |
+| 9️⃣ | [Oklahoma State](https://twitter.com/search?q=Oklahoma%20State) | — |
+| 🔟 | [baekhyun50K](https://twitter.com/search?q=baekhyun) | `50K` |
 
 </details>
 
-<sub>🕐 更新于 2026-12-29 13:15 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-30 12:04 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-29 13:15 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-30 12:04 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 11294 | `Python` | Agent skills that turn a request into 2D game art: characters, moves, ma… |
-| 🥈 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 22906 | `Python` | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷… |
-| 🥉 | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 4077 | `Rust` | Open source WeChat client alternative for desktop, CLI, API & AI agents … |
-| 4️⃣ | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 28647 | `Python` | Autonomous Hacking Agent for Red Team |
-| 5️⃣ | [NVIDIA/warp](https://github.com/NVIDIA/warp) | 8798 | `Python` | A Python framework for GPU-accelerated simulation, robotics, and machine… |
-| 6️⃣ | [lusor-ai/lusor](https://github.com/lusor-ai/lusor) | 2765 | `TypeScript` | Bring agents to mobile. Deploy real iPhones and Android devices in the c… |
-| 7️⃣ | [google/or-tools](https://github.com/google/or-tools) | 16656 | `C++` | Google's Operations Research tools: |
-| 8️⃣ | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 1823 | `Python` | Open-source anti-detect fingerprint browser built on patched Chromium — … |
-| 9️⃣ | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 128995 | `Python` | Give your AI agent eyes to see the entire internet. Read & search Twitte… |
-| 🔟 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 88556 | `Python` | Transforms complex documents like PDFs and Office docs into LLM-ready ma… |
+| 🥇 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 13431 | `Python` | Agent skills that turn a request into 2D game art: characters, moves, ma… |
+| 🥈 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 30661 | `Python` | Autonomous Hacking Agent for Red Team |
+| 🥉 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 23984 | `Python` | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷… |
+| 4️⃣ | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 5340 | `Rust` | Open source WeChat client alternative for desktop, CLI, API & AI agents … |
+| 5️⃣ | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 8065 | `TypeScript` | Render Anything Engine: tell your AI what to make. Videos, motion graphi… |
+| 6️⃣ | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 96782 | `Go` | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (R… |
+| 7️⃣ | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 130508 | `Python` | Give your AI agent eyes to see the entire internet. Read & search Twitte… |
+| 8️⃣ | [mattpocock/skills](https://github.com/mattpocock/skills) | 361089 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 9️⃣ | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 133170 | `Rust` | The design vocabulary for your coding agent. Steer with polish and bolde… |
+| 🔟 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | 17806 | `JavaScript` | We're rebuilding and open-sourcing the world’s software from scratch. |
 
 </details>
 
-<sub>🕐 更新于 2026-12-29 13:15 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-30 12:04 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
