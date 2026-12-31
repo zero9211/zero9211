@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Cooper Flagg13K](https://twitter.com/search?q=Cooper%20Flagg) | `13K` |
-| 🥈 | [Clemson15K](https://twitter.com/search?q=Clemson) | `15K` |
-| 🥉 | [#PopTartsBowl](https://twitter.com/search?q=%23PopTartsBowl) | — |
-| 4️⃣ | [Dabo](https://twitter.com/search?q=Dabo) | — |
-| 5️⃣ | [Schumer71K](https://twitter.com/search?q=Schumer) | `71K` |
-| 6️⃣ | [#WWENXT](https://twitter.com/search?q=%23WWENXT) | — |
-| 7️⃣ | [Fetterman42K](https://twitter.com/search?q=Fetterman) | `42K` |
-| 8️⃣ | [Pacers](https://twitter.com/search?q=Pacers) | — |
-| 9️⃣ | [Oklahoma State](https://twitter.com/search?q=Oklahoma%20State) | — |
-| 🔟 | [baekhyun50K](https://twitter.com/search?q=baekhyun) | `50K` |
+| 🥇 | [Mensah11K](https://twitter.com/search?q=Mensah) | `11K` |
+| 🥈 | [Utah44K](https://twitter.com/search?q=Utah) | `44K` |
+| 🥉 | [Pro Bowl14K](https://twitter.com/search?q=Pro%20Bowl) | `14K` |
+| 4️⃣ | [Miami166K](https://twitter.com/search?q=Miami) | `166K` |
+| 5️⃣ | [Dampier](https://twitter.com/search?q=Dampier) | — |
+| 6️⃣ | [Dawson](https://twitter.com/search?q=Dawson) | — |
+| 7️⃣ | [Grok 5](https://twitter.com/search?q=Grok%205) | — |
+| 8️⃣ | [Danforth](https://twitter.com/search?q=Danforth) | — |
+| 9️⃣ | [Utes](https://twitter.com/search?q=Utes) | — |
+| 🔟 | [Wayshawn Parker](https://twitter.com/search?q=Wayshawn%20Parker) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-30 12:04 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2026-12-31 12:16 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-30 12:04 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2026-12-31 12:16 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 13431 | `Python` | Agent skills that turn a request into 2D game art: characters, moves, ma… |
-| 🥈 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 30661 | `Python` | Autonomous Hacking Agent for Red Team |
-| 🥉 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon) | 23984 | `Python` | 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷… |
-| 4️⃣ | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 5340 | `Rust` | Open source WeChat client alternative for desktop, CLI, API & AI agents … |
-| 5️⃣ | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 8065 | `TypeScript` | Render Anything Engine: tell your AI what to make. Videos, motion graphi… |
-| 6️⃣ | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 96782 | `Go` | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (R… |
-| 7️⃣ | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 130508 | `Python` | Give your AI agent eyes to see the entire internet. Read & search Twitte… |
-| 8️⃣ | [mattpocock/skills](https://github.com/mattpocock/skills) | 361089 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
-| 9️⃣ | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 133170 | `Rust` | The design vocabulary for your coding agent. Steer with polish and bolde… |
-| 🔟 | [HeyPuter/everything](https://github.com/HeyPuter/everything) | 17806 | `JavaScript` | We're rebuilding and open-sourcing the world’s software from scratch. |
+| 🥇 | [cursor/plugins](https://github.com/cursor/plugins) | 33023 | `TypeScript` | Cursor plugin specification and official plugins |
+| 🥈 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 15002 | `Python` | Agent skills that turn a request into 2D game art: characters, moves, ma… |
+| 🥉 | [mattpocock/skills](https://github.com/mattpocock/skills) | 362607 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 4️⃣ | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 46851 | `Python` | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative… |
+| 5️⃣ | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 134165 | `Rust` | The design vocabulary for your coding agent. Steer with polish and bolde… |
+| 6️⃣ | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 32313 | `Python` | Autonomous Hacking Agent for Red Team |
+| 7️⃣ | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 97295 | `Go` | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (R… |
+| 8️⃣ | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 5793 | `HTML` | Paused. Updates: thisnick.me/updates |
+| 9️⃣ | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 70065 | `JavaScript` | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, a… |
+| 🔟 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 89912 | `Python` | Transforms complex documents like PDFs and Office docs into LLM-ready ma… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-30 12:04 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2026-12-31 12:16 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
