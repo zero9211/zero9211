@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Mensah11K](https://twitter.com/search?q=Mensah) | `11K` |
-| 🥈 | [Utah44K](https://twitter.com/search?q=Utah) | `44K` |
-| 🥉 | [Pro Bowl14K](https://twitter.com/search?q=Pro%20Bowl) | `14K` |
-| 4️⃣ | [Miami166K](https://twitter.com/search?q=Miami) | `166K` |
-| 5️⃣ | [Dampier](https://twitter.com/search?q=Dampier) | — |
-| 6️⃣ | [Dawson](https://twitter.com/search?q=Dawson) | — |
-| 7️⃣ | [Grok 5](https://twitter.com/search?q=Grok%205) | — |
-| 8️⃣ | [Danforth](https://twitter.com/search?q=Danforth) | — |
-| 9️⃣ | [Utes](https://twitter.com/search?q=Utes) | — |
-| 🔟 | [Wayshawn Parker](https://twitter.com/search?q=Wayshawn%20Parker) | — |
+| 🥇 | [Happy New Year7M](https://twitter.com/search?q=Happy%20New%20Year) | `7M` |
+| 🥈 | [Bengals36K](https://twitter.com/search?q=Bengals) | `36K` |
+| 🥉 | [Al Golden](https://twitter.com/search?q=Al%20Golden) | — |
+| 4️⃣ | [Derrick Henry](https://twitter.com/search?q=Derrick%20Henry) | — |
+| 5️⃣ | [#CNNNYE](https://twitter.com/search?q=%23CNNNYE) | — |
+| 6️⃣ | [Happy 2027110K](https://twitter.com/search?q=Happy%202027) | `110K` |
+| 7️⃣ | [Tee Higgins](https://twitter.com/search?q=Tee%20Higgins) | — |
+| 8️⃣ | [Gage Larvadain](https://twitter.com/search?q=Gage%20Larvadain) | — |
+| 9️⃣ | [#BALvsCIN](https://twitter.com/search?q=%23BALvsCIN) | — |
+| 🔟 | [Joe Burrow](https://twitter.com/search?q=Joe%20Burrow) | — |
 
 </details>
 
-<sub>🕐 更新于 2026-12-31 12:16 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2027-01-01 12:35 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2026-12-31 12:16 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2027-01-01 12:35 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [cursor/plugins](https://github.com/cursor/plugins) | 33023 | `TypeScript` | Cursor plugin specification and official plugins |
-| 🥈 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 15002 | `Python` | Agent skills that turn a request into 2D game art: characters, moves, ma… |
-| 🥉 | [mattpocock/skills](https://github.com/mattpocock/skills) | 362607 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
-| 4️⃣ | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | 46851 | `Python` | VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative… |
-| 5️⃣ | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 134165 | `Rust` | The design vocabulary for your coding agent. Steer with polish and bolde… |
-| 6️⃣ | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | 32313 | `Python` | Autonomous Hacking Agent for Red Team |
-| 7️⃣ | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 97295 | `Go` | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (R… |
-| 8️⃣ | [thisnick/agent-wechat](https://github.com/thisnick/agent-wechat) | 5793 | `HTML` | Paused. Updates: thisnick.me/updates |
-| 9️⃣ | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 70065 | `JavaScript` | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, a… |
-| 🔟 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 89912 | `Python` | Transforms complex documents like PDFs and Office docs into LLM-ready ma… |
+| 🥇 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 16084 | `Python` | Agent skills that turn a request into 2D game art: characters, moves, ma… |
+| 🥈 | [mattpocock/skills](https://github.com/mattpocock/skills) | 363734 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 🥉 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 56069 | `TypeScript` | Shannon is an AI pentester for web applications and APIs. It analyzes yo… |
+| 4️⃣ | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 90694 | `Python` | Transforms complex documents like PDFs and Office docs into LLM-ready ma… |
+| 5️⃣ | [soxoj/maigret](https://github.com/soxoj/maigret) | 43050 | `Python` | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
+| 6️⃣ | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 227488 | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. I… |
+| 7️⃣ | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 9730 | `TypeScript` | Render Anything Engine: tell your AI what to make. Videos, motion graphi… |
+| 8️⃣ | [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 8812 | `Go` | 🪓 An orchestration engine for background tasks, AI agents, and durable w… |
+| 9️⃣ | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 88373 | `Python` | An open-source long-horizon SuperAgent harness that researches, codes, a… |
+| 🔟 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | 7976 | `Rust` | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows… |
 
 </details>
 
-<sub>🕐 更新于 2026-12-31 12:16 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2027-01-01 12:35 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
