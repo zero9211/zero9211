@@ -57,20 +57,20 @@
 
 | # | 热门话题 | 讨论量 |
 |:---:|:---|---:|
-| 🥇 | [Happy New Year7M](https://twitter.com/search?q=Happy%20New%20Year) | `7M` |
-| 🥈 | [Bengals36K](https://twitter.com/search?q=Bengals) | `36K` |
-| 🥉 | [Al Golden](https://twitter.com/search?q=Al%20Golden) | — |
-| 4️⃣ | [Derrick Henry](https://twitter.com/search?q=Derrick%20Henry) | — |
-| 5️⃣ | [#CNNNYE](https://twitter.com/search?q=%23CNNNYE) | — |
-| 6️⃣ | [Happy 2027110K](https://twitter.com/search?q=Happy%202027) | `110K` |
-| 7️⃣ | [Tee Higgins](https://twitter.com/search?q=Tee%20Higgins) | — |
-| 8️⃣ | [Gage Larvadain](https://twitter.com/search?q=Gage%20Larvadain) | — |
-| 9️⃣ | [#BALvsCIN](https://twitter.com/search?q=%23BALvsCIN) | — |
-| 🔟 | [Joe Burrow](https://twitter.com/search?q=Joe%20Burrow) | — |
+| 🥇 | [Iran1.1M](https://twitter.com/search?q=Iran) | `1.1M` |
+| 🥈 | [MOAB32K](https://twitter.com/search?q=MOAB) | `32K` |
+| 🥉 | [IRGC66K](https://twitter.com/search?q=IRGC) | `66K` |
+| 4️⃣ | [#SmackDown](https://twitter.com/search?q=%23SmackDown) | — |
+| 5️⃣ | [Georgia71K](https://twitter.com/search?q=Georgia) | `71K` |
+| 6️⃣ | [Mother of All Bombs24K](https://twitter.com/search?q=Mother%20of%20All%20Bombs) | `24K` |
+| 7️⃣ | [Tel Aviv119K](https://twitter.com/search?q=Tel%20Aviv) | `119K` |
+| 8️⃣ | [C-130](https://twitter.com/search?q=C-130) | — |
+| 9️⃣ | [Tehran72K](https://twitter.com/search?q=Tehran) | `72K` |
+| 🔟 | [Fentanyl66K](https://twitter.com/search?q=Fentanyl) | `66K` |
 
 </details>
 
-<sub>🕐 更新于 2027-01-01 12:35 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
+<sub>🕐 更新于 2027-01-02 11:59 CST &nbsp;·&nbsp; 数据来源: trends24.in</sub>
 <!-- TRENDING-X-END -->
 
 <!-- TRENDING-SUBSTACK-START -->
@@ -81,7 +81,7 @@
 
 </details>
 
-<sub>🕐 更新于 2027-01-01 12:35 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
+<sub>🕐 更新于 2027-01-02 11:59 CST &nbsp;·&nbsp; 数据来源: substack.com</sub>
 <!-- TRENDING-SUBSTACK-END -->
 
 <!-- TRENDING-GITHUB-START -->
@@ -90,20 +90,20 @@
 
 | # | 项目 | ⭐ Stars | 语言 | 简介 |
 |:---:|:---|:---:|:---:|:---|
-| 🥇 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge) | 16084 | `Python` | Agent skills that turn a request into 2D game art: characters, moves, ma… |
-| 🥈 | [mattpocock/skills](https://github.com/mattpocock/skills) | 363734 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
-| 🥉 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 56069 | `TypeScript` | Shannon is an AI pentester for web applications and APIs. It analyzes yo… |
-| 4️⃣ | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 90694 | `Python` | Transforms complex documents like PDFs and Office docs into LLM-ready ma… |
-| 5️⃣ | [soxoj/maigret](https://github.com/soxoj/maigret) | 43050 | `Python` | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
-| 6️⃣ | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 227488 | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. I… |
-| 7️⃣ | [shinyobjectz/raea](https://github.com/shinyobjectz/raea) | 9730 | `TypeScript` | Render Anything Engine: tell your AI what to make. Videos, motion graphi… |
-| 8️⃣ | [hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet) | 8812 | `Go` | 🪓 An orchestration engine for background tasks, AI agents, and durable w… |
-| 9️⃣ | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | 88373 | `Python` | An open-source long-horizon SuperAgent harness that researches, codes, a… |
-| 🔟 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | 7976 | `Rust` | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows… |
+| 🥇 | [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker) | 9820 | `Rust` | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows… |
+| 🥈 | [mattpocock/skills](https://github.com/mattpocock/skills) | 365025 | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 🥉 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 228469 | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. I… |
+| 4️⃣ | [t8y2/motty](https://github.com/t8y2/motty) | 7009 | `Go` | SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native … |
+| 5️⃣ | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 42528 | `Rust` | Hundreds of models & providers. One command to find what runs on your ha… |
+| 6️⃣ | [OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o) | 28409 | `Python` | See, listen, and speak while thinking and acting. |
+| 7️⃣ | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | 56522 | `TypeScript` | Shannon is an AI pentester for web applications and APIs. It analyzes yo… |
+| 8️⃣ | [soxoj/maigret](https://github.com/soxoj/maigret) | 43854 | `Python` | 🕵️‍♂️ Collect a dossier on a person by username from 30K websites |
+| 9️⃣ | [google/osv-scanner](https://github.com/google/osv-scanner) | 12694 | `Go` | Vulnerability scanner written in Go which uses the data provided by http… |
+| 🔟 | [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) | 73665 | `Rust` | Truly independent web browser |
 
 </details>
 
-<sub>🕐 更新于 2027-01-01 12:35 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
+<sub>🕐 更新于 2027-01-02 11:59 CST &nbsp;·&nbsp; 数据来源: github.com/trending</sub>
 <!-- TRENDING-GITHUB-END -->
 
 ---
